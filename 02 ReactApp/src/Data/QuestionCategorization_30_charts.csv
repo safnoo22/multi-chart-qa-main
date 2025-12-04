@@ -1,0 +1,801 @@
+q_id,image_id,question,info
+1,304,"At approximately what global mean surface temperature increase do risks become ""very high"" (purple) for RFC1 (Unique and threatened systems)?",NoCaption
+2,304,At what approximate global mean surface temperature (GMST) increase above pre-industrial levels does RFC1 (Unique and threatened systems) transition to very high risk?,WithCaption
+3,304,At approximately what global mean surface temperature (GMST) increase do impacts to RFC1 (Unique and threatened systems) transition from high to very high risk?,WithCaption_Category
+4,304,How does the level of risk within each RFC category escalate as global mean surface temperature (GMST) increases from 0°C to 2°C?,WithCaption_Category_Keywords
+5,304,"Which RFC reaches a ""high"" level of concern (red) at the lowest temperature increase?",NoCaption
+6,304,Which RFC shows the earliest onset of high or very high risks as global temperatures increase?,WithCaption
+7,304,Which RFC shows the earliest transition from undetectable to moderate risk levels as GMST increases from 0°C to 2°C?,WithCaption_Category
+8,304,What does the earlier transition from white to yellow in RFC1 compared to RFC4 suggest about the relative sensitivity of unique and threatened systems versus global aggregate impacts?,WithCaption_Category_Keywords
+9,304,How does the confidence level vary across the RFCs for transitions from yellow to red risk levels?,NoCaption
+10,304,How does the risk level of RFC2 (Extreme weather events) change between 0°C and 2°C of global warming?,WithCaption
+11,304,"How does the onset of high-risk levels differ between RFC3 (Distribution of impacts) and RFC4 (Global aggregate impacts), and what might this imply about the relative sensitivity of distributional impacts?",WithCaption_Category
+12,304,"Given that RFC5 begins exhibiting high risks below 2°C, what might this imply about the probabilistic likelihood of large-scale singular events even under moderate warming scenarios?",WithCaption_Category_Keywords
+13,304,Which RFC’s transition to “very high” risk occurs at the highest temperature level?,NoCaption
+14,304,"What does the grey bar in the chart represent, and how does it relate to the risk levels identified?",WithCaption
+15,304,"What trend can be observed in the progressive increase in risk level across all RFCs as GMST rises, and which RFC displays the steepest gradient?",WithCaption_Category
+16,304,"How does the confidence level assigned to each transition (L, M, H, VH) affect the interpretation of risk thresholds across different RFCs?",WithCaption_Category_Keywords
+17,304,What is the approximate temperature range where RFC3 (Distribution of impacts) moves from “undetectable” to “moderate” risk?,NoCaption
+18,304,Which RFCs account for limits to adaptation in their assessments?,WithCaption
+19,304,"Based on the visual data, which RFCs are already at a high or very high risk level during the 2006–2015 GMST range (represented by the grey bar)?",WithCaption_Category
+20,304,"How does the grey bar (2006-2015 GMST range) intersect with the risk levels of each RFC, and what does this indicate about the current exposure to climate-related risks?",WithCaption_Category_Keywords
+21,304,How does the risk severity for RFC4 (Global aggregate impacts) compare to RFC2 (Extreme weather events) around a 2°C temperature increase?,NoCaption
+22,304,How is the transition from high to very high risk visually represented across the different RFC categories?,WithCaption
+23,304,"Given that RFC5 involves large-scale singular events, at what temperature does this RFC reach high risk, and how does the confidence level compare to other RFCs?",WithCaption_Category
+24,304,"Considering RFC3 (distribution of impacts) shows transition to moderate and high risk at lower GMST than RFC4 (global aggregate impacts), what can be inferred about equity and vulnerability in climate change consequences?",WithCaption_Category_Keywords
+25,304,Which RFCs display a “very high” risk level with only medium (M) confidence?,NoCaption
+26,304,"According to the chart, at approximately what GMST does RFC4 (Global aggregate impacts) begin to show moderate and high risk levels?",WithCaption
+27,304,"What can be inferred about the confidence levels associated with the transition to high and very high risk for each RFC, and how does this affect the reliability of comparative assessments?",WithCaption_Category
+28,304,What observed patterns in color transitions across RFCs could be used to assess the relative performance of adaptation strategies within different social or ecological systems?,WithCaption_Category_Keywords
+29,304,"What is the significance of the gray bar labeled “2006–2015,” and how does it relate to current risk levels?",NoCaption
+30,304,"Which RFC is assessed to reach high risk levels last as GMST rises, and what might this indicate about its climate sensitivity?",WithCaption
+31,304,"How does the pattern of risk escalation for RFC2 (Extreme weather events) compare to RFC1, in terms of both temperature thresholds and color transitions?",WithCaption_Category
+32,304,"How might the inclusion of limits to adaptation in RFC1, 3, and 5 influence future predictive modeling or risk forecasting under various emissions scenarios?",WithCaption_Category_Keywords
+33,304,At what temperature increases do all five RFCs reach at least a “high” (red) risk level?,NoCaption
+34,304,"What confidence levels are associated with the transitions in risk levels for each RFC, and how are they indicated?",WithCaption
+35,304,What probabilistic reasoning could be applied to assess which RFC is most likely to reach very high risk at the lowest GMST increase?,WithCaption_Category
+36,304,How does the use of expert judgement and literature review instead of quantitative modeling impact the uncertainty or confidence bounds in this visualization?,WithCaption_Category_Keywords
+37,304,"Which RFC shows the greatest range of temperature increase before reaching “very high” risk, and what does this imply?",NoCaption
+38,304,"How does the concept of adaptation influence the assessment of risk levels, particularly in RFC1, RFC3, and RFC5?",WithCaption
+39,304,What implications can be drawn from the fact that all RFCs eventually shift into at least high risk categories by the time GMST reaches 2°C?,WithCaption_Category
+40,304,"Based on the color-coded risk gradients, what could be the implications for setting international climate policy thresholds or targets at or below 1.5°C warming?",WithCaption_Category_Keywords
+41,317,How has the total effective radiative forcing (ERF) changed from 1750 to 2000?,NoCaption
+42,317,How have total effective radiative forcings (ERFs) changed from 1750 to 2011 according to the chart?,WithCaption
+43,317,"How does the cumulative anthropogenic effective radiative forcing (ERF) trend compare to the total ERF throughout the industrial era, as shown by the red and black dashed lines?",WithCaption_Category
+44,317,"How does the total anthropogenic effective radiative forcing (ERF) trend compare to the total ERF over time, particularly after 1950, and what may this suggest about human contributions relative to natural ones?",WithCaption_Category_Keywords
+45,317,Which forcing component appears to have the greatest positive contribution to total ERF?,NoCaption
+46,317,What trends can be observed in the anthropogenic-only ERF over the industrial era?,WithCaption
+47,317,What general pattern can be observed in the positive vs. negative ERFs from 1750 to 2011 based on the colored regions above and below the zero line?,WithCaption_Category
+48,317,What do the shaded bands representing different forcing terms indicate about the variability and relative contribution of each component to the total ERF throughout the industrial era?,WithCaption_Category_Keywords
+49,317,Around which time period did the total anthropogenic ERF begin to significantly increase?,NoCaption
+50,317,Which components contributed most significantly to positive ERF values by 2011?,WithCaption
+51,317,"During what time period does the total ERF (black dashed line) begin to show a consistent upward trend, and what component forcings most contribute to this change?",WithCaption_Category
+52,317,"Based on the dashed lines representing cumulative forcings, how confident can we be in distinguishing anthropogenic impacts from natural ones by 2011, considering the observed separation?",WithCaption_Category_Keywords
+53,317,How do negative forcing components such as aerosols and land use impact the total ERF?,NoCaption
+54,317,Which forcing mechanisms contributed to negative ERFs throughout the industrial era?,WithCaption
+55,317,"Which components contribute negatively to ERF the most during the 20th century, and how is this reflected visually in the stacked chart?",WithCaption_Category
+56,317,What does the widening gap between the total anthropogenic ERF (red dotted line) and the zero baseline suggest about the cumulative role of human activity over time?,WithCaption_Category_Keywords
+57,317,What trend is observed in volcanic forcing over time?,NoCaption
+58,317,How did volcanic activity affect ERF over time based on the chart?,WithCaption
+59,317,What does the widening spread of the colored bands related to anthropogenic ERFs suggest about their increasing role over time?,WithCaption_Category
+60,317,"How did the rate of increase in positive ERF contributors like carbon dioxide and tropospheric ozone change between 1950 and 2000, and what does this imply about their relative growth?",WithCaption_Category_Keywords
+61,317,How does the contribution of carbon dioxide to ERF compare to that of other well-mixed greenhouse gases (WMGHG)?,NoCaption
+62,317,What does the grouping of black carbon on snow and contrails into a single term suggest about their combined impact?,WithCaption
+63,317,"Based on the chart, how did the total anthropogenic forcing (red dashed line) change from 1950 to 2011, and what does this imply about human impact on climate during that period?",WithCaption_Category
+64,317,"Given the presence of both positive and negative ERFs in the chart, how might the competing influences of aerosol-radiation interaction and greenhouse gases complicate efforts to estimate net warming?",WithCaption_Category_Keywords
+65,317,What is the effect of solar forcing on the overall ERF throughout the time series?,NoCaption
+66,317,"How do the total and anthropogenic ERF values shown by dashed lines compare across different time periods (e.g., 1950, 1980, 2011)?",WithCaption
+67,317,"How do eruptions or volcanic forcings, indicated by sharp downward spikes, affect the overall ERF trajectory, particularly in the 1800s and early 1900s?",WithCaption_Category
+68,317,"How might uncertainties in the 2011 ERF values, as mentioned in the caption, impact interpretation of observed long-term trends in total and anthropogenic forcing?",WithCaption_Category_Keywords
+69,317,"During which periods do dips in total ERF occur, and what components contribute to those dips?",NoCaption
+70,317,Which components of the ERF experienced the most significant growth during the 20th century?,WithCaption
+71,317,"Which ERF components remain relatively stable over time, and what might this indicate about their contribution to long-term climatic forcing?",WithCaption_Category
+72,317,"What role do volcanic and solar forcings appear to play in the observed fluctuations of total ERF in the earlier period (1750–1900), and how are these patterns distinct from anthropogenic trends?",WithCaption_Category_Keywords
+73,317,How does the effective radiative forcing from black carbon on snow and contrails evolve over the 20th century?,NoCaption
+74,317,How does the chart visually distinguish between natural and anthropogenic forcing mechanisms?,WithCaption
+75,317,How do aerosol-related forcings (both radiation and cloud interactions) compare in magnitude and direction to greenhouse gas forcings like carbon dioxide and tropospheric ozone?,WithCaption_Category
+76,317,How might the grouping of black carbon on snow and contrails into a single term affect the interpretation of individual anthropogenic contributions to total ERF?,WithCaption_Category_Keywords
+77,317,What can be inferred about the overall role of anthropogenic factors in shaping the total ERF by the year 2000?,NoCaption
+78,317,What does the continued growth in the ERF values imply about human impact on climate forcing over time?,WithCaption
+79,317,"Based on the visual representation, what does the increasing gap between total and anthropogenic-only ERF after 1950 suggest about the role of natural forcing mechanisms?",WithCaption_Category
+80,317,"Considering the sharp increases and variability in negative ERFs associated with aerosol-cloud interactions during the 20th century, what challenges might this present in climate modeling and forecasting?",WithCaption_Category_Keywords
+81,324,How does the projected temperature change from 1990 to 2100 compare across different models under the A1B scenario (Panel a)?,NoCaption
+82,324,How does the projected temperature change from 1990 to 2100 differ among the five WRE stabilization profiles across the various AOGCMs shown in panel (a)?,WithCaption
+83,324,Which WRE stabilization profile yields the lowest projected temperature change by 2100 across all AOGCMs in panel (a)?,WithCaption_Category
+84,324,"How does the temperature change under the A1B scenario compare to the WRE and S stabilisation profiles across all models for the year 2100, and what does this suggest about the relative performance of stabilisation versus baseline scenarios?",WithCaption_Category_Keywords
+85,324,Which emission scenario shows the highest temperature increase by 2350 according to Panel (b)?,NoCaption
+86,324,"In panel (b), which WRE stabilization profile results in the highest projected temperature change from 1990 to 2350, and how consistent is this across different models?",WithCaption
+87,324,"In panel (b), how do the temperature change projections for WRE450 compare to those for WRE1000, and what does this suggest about the long-term efficacy of stronger stabilization targets?",WithCaption_Category
+88,324,"What patterns of variability can be observed in temperature projections among different AOGCMs (e.g., GFDL_R15_b vs. DOE_PCM) for the same stabilisation profile, and how might this reflect uncertainty in climate modeling?",WithCaption_Category_Keywords
+89,324,"How consistent are the temperature projections for a given scenario (e.g., WRE450 or S650) across different climate models?",NoCaption
+90,324,How does the temperature change under the A1B scenario compare to the WRE450 scenario in both 2100 (a) and 2350 (b)?,WithCaption
+91,324,"Which AOGCM produces the highest projected temperature increases from 1990 to 2350 for both WRE and S profiles, and how consistent is its output across different scenarios?",WithCaption_Category
+92,324,"To what extent do different WRE stabilisation profiles (WRE1000 to WRE450) show a consistent trend of decreasing temperature change over time, and how does this variation illustrate probabilistic differences in model outputs?",WithCaption_Category_Keywords
+93,324,"In Panel (d), which model predicts the highest temperature change under the S750 scenario by 2350?",NoCaption
+94,324,"According to panels (c) and (d), how does the projected temperature change under the S750 scenario compare to that under the S450 scenario?",WithCaption
+95,324,"In both panels (c) and (d), how does the S450 profile’s projected temperature change vary across different AOGCMs, and does it appear more or less stable than other S profiles?",WithCaption_Category
+96,324,"Does the spread of temperature change increase or decrease when extending the projection from 2100 to 2350 (comparing panels a vs. b and c vs. d), and what could account for greater variability or convergence in longer-term projections?",WithCaption_Category_Keywords
+97,324,How do temperature projections under WRE scenarios (Panel b) compare to those under S scenarios (Panel d) for the same projection year (2350)?,NoCaption
+98,324,"Are there significant differences between model outputs for the same stabilization scenario in any of the four panels, and which models show the greatest variation?",WithCaption
+99,324,"What trend is observed when moving from higher to lower stabilization profiles (e.g., WRE1000 to WRE450 or S750 to S450) in terms of temperature change in panels (a) through (d)?",WithCaption_Category
+100,324,"How does the median or central tendency of temperature change across stabilisation profiles differ between the WRE and S series in the 2350 projections, and what might this indicate about long-term emission reduction effectiveness?",WithCaption_Category_Keywords
+101,324,Which scenario consistently results in the lowest projected temperature increases across all models and years?,NoCaption
+102,324,"Comparing panels (a) and (c), how does the temperature response differ between WRE and S profiles under the same AOGCMs for the year 2100?",WithCaption
+103,324,"Based on panel (a), how does the A1B base scenario compare to the WRE profiles with respect to projected temperature change by 2100?",WithCaption_Category
+104,324,"Is there any evidence of clustering in the temperature outcomes for any particular group of models or scenarios, and how might this clustering be interpreted in terms of model calibration or assumptions?",WithCaption_Category_Keywords
+105,324,Are the models in Panels (a) and (c) producing similar temperature projections for the same scenarios (A1B) by 2100?,NoCaption
+106,324,"Which stabilization scenario leads to the lowest overall temperature change by 2350 in panel (d), and is this consistent across all the models?",WithCaption
+107,324,"In panel (d), which stabilization scenario appears to lead to the greatest convergence in model outcomes, and what might this suggest about model agreement under stronger mitigation strategies?",WithCaption_Category
+108,324,"In terms of descriptive statistics, which stabilisation profile appears to have the lowest overall temperature increase across models and timeframes, and is this consistency robust across both panel sets?",WithCaption_Category_Keywords
+109,324,How does the temperature change from 1990 to 2350 in Panel (b) differ between WRE1000 and WRE450?,NoCaption
+110,324,"In panel (b), does the temperature continue to rise significantly beyond 2100 under more lenient stabilization profiles like WRE1000, and how does this compare to stricter ones like WRE450?",WithCaption
+111,324,Does the relative ranking of stabilization profiles (in terms of magnitude of temperature change) remain consistent between the 2100 and 2350 horizons across panels (a) through (d)?,WithCaption_Category
+112,324,"How do the differences in temperature change between the WRE450 and WRE1000 scenarios evolve from 2100 to 2350, and what might this imply about the cumulative effects of higher versus lower stabilisation targets?",WithCaption_Category_Keywords
+113,324,"What trends can be observed in temperature projections when moving from high (e.g., WRE1000/S750) to low (e.g., WRE450/S450) emission scenarios?",NoCaption
+114,324,"Considering panel (c), how does the inclusion of the A1B base scenario help in contextualizing the effectiveness of the S profiles?",WithCaption
+115,324,"How do the projections in panel (b) suggest potential risks associated with delayed stabilization, particularly for WRE profiles with higher ppm targets?",WithCaption_Category
+116,324,"Could the apparent differences in temperature change between the stabilisation profiles be partly due to assumptions built into the simple climate model, and how might different assumptions influence these forecasted outcomes?",WithCaption_Category_Keywords
+117,324,Which model appears to produce the most conservative (lowest) temperature increase estimates across all panels and scenarios?,NoCaption
+118,324,How does the length of the projection period (to 2100 vs. to 2350) impact the observed differences between stabilization scenarios in both WRE and S profiles?,WithCaption
+119,324,"Comparing panels (a) and (c), under the same time frame (1990 to 2100), how do the WRE and S profiles differ in terms of the range and variability of projected temperature changes?",WithCaption_Category
+120,324,What implications might the differences between models such as HadCM3 and CSIRO Mk2 under similar scenarios have for policy-related forecasting and the interpretation of average vs. outlier behavior?,WithCaption_Category_Keywords
+121,330,How does the Revelle or buffer factor (RF) change with increasing partial pressure of CO₂ (pCO₂) according to the graph in panel (a)?,NoCaption
+122,330,How does the Revelle factor change with increasing partial pressure of CO₂ (pCO₂) according to panel (a)?,WithCaption
+123,330,"How does the Revelle factor change as a function of increasing CO₂ partial pressure according to panel (a), and what does this imply about buffer capacity?",WithCaption_Category
+124,330,"How does the Revelle factor vary with increasing CO₂ partial pressure in panel (a), and what does this suggest about the ocean’s buffering capacity as atmospheric CO₂ rises?",WithCaption_Category_Keywords
+125,330,What is the approximate Revelle factor when pCO₂ is around 300 μatm in panel (a)?,NoCaption
+126,330,At approximately what pCO₂ value does the Revelle factor reach 10 in panel (a)?,WithCaption
+127,330,At approximately what CO₂ partial pressure does the Revelle factor reach a value of 10 in panel (a)?,WithCaption_Category
+128,330,"In panel (b), which ocean regions exhibit the highest buffer factor values, and how might this relate to their vulnerability to atmospheric CO₂ increases?",WithCaption_Category_Keywords
+129,330,Which ocean regions show the highest Revelle Factor values on the map in panel (b)?,NoCaption
+130,330,"What does a high Revelle factor indicate about the buffer capacity of ocean surface waters, as described in the caption?",WithCaption
+131,330,"Based on the map in panel (b), which latitudinal regions exhibit the highest Revelle factor values, and what does this suggest about the buffer capacity in those areas?",WithCaption_Category
+132,330,What trends or spatial patterns can be observed in the Revelle factor distribution across different ocean latitudes in panel (b)?,WithCaption_Category_Keywords
+133,330,"In panel (b), how does the Revelle Factor vary with latitude?",NoCaption
+134,330,Which regions of the ocean surface show the lowest buffer capacity (highest Revelle factor) in panel (b)?,WithCaption
+135,330,"How does the geographical distribution of the Revelle factor in 1994, as shown in panel (b), suggest differences in ocean surface water chemistry between the equatorial and polar regions?",WithCaption_Category
+136,330,"How might the low buffer capacity in Southern Ocean and North Pacific regions, as indicated by high Revelle factor values in panel (b), influence ocean acidification processes?",WithCaption_Category_Keywords
+137,330,"Which oceanic regions have the lowest Revelle Factor values, and what colors represent them in panel (b)?",NoCaption
+138,330,How does the Revelle factor vary with latitude in panel (b)?,WithCaption
+139,330,"What spatial patterns in the Revelle factor are visible across ocean basins (e.g., Pacific vs. Atlantic), and how might these influence regional ocean carbon uptake efficiency?",WithCaption_Category
+140,330,"Given the steady increase of the Revelle factor with pCO₂ in panel (a), what implications does this have for the predictability and risk assessment of future oceanic pH changes?",WithCaption_Category_Keywords
+141,330,Are there any equatorial regions with relatively high Revelle Factor values compared to their surroundings?,NoCaption
+142,330,What approximate range of Revelle factor values is observed in the equatorial regions according to panel (b)?,WithCaption
+143,330,"What is the observed range of Revelle factor values across the globe in panel (b), and how does this compare to the range illustrated in panel (a)?",WithCaption_Category
+144,330,How does the relative color gradient used in panel (b) enhance the interpretation of buffer capacity differences across ocean basins?,WithCaption_Category_Keywords
+145,330,Is there a general trend in Revelle Factor between the northern and southern hemispheres based on the map in panel (b)?,NoCaption
+146,330,Are there any noticeable differences in the Revelle factor between the Northern and Southern Hemispheres based on the map in panel (b)?,WithCaption
+147,330,"Given the steady increase observed in panel (a), what forecasting implications might this trend have for future ocean buffer capacity as atmospheric CO₂ continues to rise?",WithCaption_Category
+148,330,"Could the observed correlation between high Revelle factor values and high-latitude regions in panel (b) be influenced by regional differences in salinity, temperature, or alkalinity not displayed?",WithCaption_Category_Keywords
+149,330,How does the Revelle Factor distribution on the map in panel (b) correspond to the values shown on the color scale?,NoCaption
+150,330,How does the color gradient in panel (b) represent changes in oceanic buffering capacity?,WithCaption
+151,330,"In panel (b), which ocean regions have the lowest Revelle factors, and what might this indicate about their resilience to CO₂ uptake?",WithCaption_Category
+152,330,"What descriptive statistics (e.g., range or mode) could be calculated from the distribution of Revelle factor values in the global map to summarize regional variability?",WithCaption_Category_Keywords
+153,330,"What is the range of Revelle Factor values represented in panel (b), and how do they compare with the values in panel (a)?",NoCaption
+154,330,"Based on panel (a), how sensitive is the Revelle factor to changes in pCO₂ between 200 and 500 µatm?",WithCaption
+155,330,How might the different color gradients used in panel (b) help visually convey variations in ocean buffer capacity across geographic regions?,WithCaption_Category
+156,330,"Are there specific equatorial or tropical regions displaying anomalously high or low buffer capacity compared to the surrounding areas, and what could this imply for localized climate sensitivity?",WithCaption_Category_Keywords
+157,330,"Based on both panels, what relationship can be inferred between atmospheric pCO₂ and the spatial distribution of the Revelle Factor in the ocean?",NoCaption
+158,330,How might the information in panels (a) and (b) be used together to assess regional vulnerability to ocean acidification?,WithCaption
+159,330,"Based on both charts, what could be inferred about the relationship between increasing atmospheric CO₂ and the vulnerability of oceans to acidification?",WithCaption_Category
+160,330,"Considering the consistent upward trend in panel (a), could a forecasting model be developed to estimate future buffer factor changes based on projected atmospheric CO₂ concentrations?",WithCaption_Category_Keywords
+161,337,Which mitigation option contributes the most to cumulative emission reduction from 2000 to 2100 according to the IPAC model?,NoCaption
+162,337,Which mitigation measure achieves the highest cumulative emissions reductions between 2000 and 2100 across the models?,WithCaption
+163,337,"Which mitigation measure exhibits the greatest cumulative emissions reduction from 2000 to 2100 across all models, and does this trend hold for the 2000–2030 period?",WithCaption_Category
+164,337,How does the cumulative emissions reduction from Energy Conservation & Efficiency compare across the four models between the short-term (2000–2030) and long-term (2000–2100) time frames?,WithCaption_Category_Keywords
+165,337,How does the projected emission reduction from renewables compare to fossil fuel switching between 2000–2100 for the IMAGE model?,NoCaption
+166,337,How do the contributions of energy conservation and efficiency to emission reductions in 2000–2030 compare to those in 2000–2100?,WithCaption
+167,337,How do the cumulative emission reduction contributions from energy conservation and efficiency compare between the IMAGE and AIM models for both stabilization targets?,WithCaption_Category
+168,337,"What observed patterns emerge in the relative contribution of CCS (Carbon Capture and Storage) across the models, and how does model exclusion of this option (e.g., AIM) influence total reductions?",WithCaption_Category_Keywords
+169,337,"In the 2000–2030 period, which model estimates the highest emission reductions from energy conservation and efficiency?",NoCaption
+170,337,"For the period 2000–2100, which models include CCS as a mitigation strategy, and what is its relative contribution in those models?",WithCaption
+171,337,"Which model shows the largest additional emissions reductions required to meet the more stringent 490–540 ppm CO₂-eq target, and which mitigation measure contributes most to this gap?",WithCaption_Category
+172,337,How do the additional reductions required to achieve the more stringent 490–540 ppm CO₂-eq target (light bars) vary by mitigation type across the models over the full century?,WithCaption_Category_Keywords
+173,337,What is the relative contribution of CCS to total cumulative emissions reductions across different models in the long-term (2000–2100)?,NoCaption
+174,337,How does the emission reduction potential of renewables change from 2000–2030 to 2000–2100?,WithCaption
+175,337,What is the relative importance of non-CO₂ mitigation compared to other measures in achieving stabilization targets by 2100?,WithCaption_Category
+176,337,What does the variation in cumulative reductions from forest sinks across models suggest about the assumed effectiveness or inclusion of land-use policies?,WithCaption_Category_Keywords
+177,337,How do the cumulative emission reductions from forest sinks differ between the MESSAGE and AIM models in the short-term (2000–2030)?,NoCaption
+178,337,"Which models do not include forest sink enhancement or CCS, and how does that affect their cumulative emissions reductions?",WithCaption
+179,337,"How does the contribution of CCS differ among models, and what can be inferred about model assumptions based on AIM not including CCS?",WithCaption_Category
+180,337,"Considering probabilistic reasoning, how might the absence of certain mitigation strategies in specific models introduce uncertainty or limit confidence in their projections?",WithCaption_Category_Keywords
+181,337,"For non-CO₂ mitigation, how do the projections of the IPAC and MESSAGE models compare over the century (2000–2100)?",NoCaption
+182,337,"Among the alternative mitigation measures, which shows the largest additional reductions needed to reach the 490–540 ppm CO₂-eq target?",WithCaption
+183,337,"In the 2000–2030 period, how does the cumulative impact of switching from fossil fuels compare to that of increasing renewable energy in emission reductions?",WithCaption_Category
+184,337,"Which mitigation measure contributes the most to total cumulative emissions reductions in the 2000–2100 period, and how might this relate to differences in underlying model assumptions or baseline scenarios?",WithCaption_Category_Keywords
+185,337,Which mitigation category shows the lowest potential for emission reductions in the IMAGE model during 2000–2030?,NoCaption
+186,337,How significant are non-CO₂ reductions compared to CO₂-focused measures in both time periods?,WithCaption
+187,337,"Which models account for forest sinks, and how significant is this measure in total cumulative reductions by 2100 in those models?",WithCaption_Category
+188,337,How do the relative performance metrics of renewables compare vs. fossil fuel switching in achieving emissions targets in both the short- and long-term panels?,WithCaption_Category_Keywords
+189,337,How does the additional emissions reduction required for achieving 490–540 ppm compare to the baseline 650 ppm reductions across all models?,NoCaption
+190,337,What differences can be observed between the models in terms of reliance on nuclear energy as a mitigation option?,WithCaption
+191,337,"Based on the chart, which mitigation options show the most variability in estimated reductions across the four models for the long-term (2000–2100) scenario?",WithCaption_Category
+192,337,"In terms of data consolidation techniques, what does the use of cumulative values suggest about the potential impact of early versus delayed mitigation actions?",WithCaption_Category_Keywords
+193,337,Are there any mitigation strategies where all models agree on a similar range of emission reductions for the 2000–2030 period?,NoCaption
+194,337,"In the 2000–2100 panel, which model projects the greatest emission reductions from fossil fuel switching?",WithCaption
+195,337,What patterns or trends can be observed regarding the relative importance of mitigation options as the timeline extends from 2030 to 2100?,WithCaption_Category
+196,337,How might the consistency or divergence in estimated reductions across models reflect differences in data interpretation actions or baseline energy system configurations?,WithCaption_Category_Keywords
+197,337,"Which model shows the most optimistic scenario for total cumulative emission reductions from 2000–2100, and in which categories is this most evident?",NoCaption
+198,337,How does the cumulative impact of mitigation measures aiming for 650 ppm CO₂-eq compare to those targeting 490–540 ppm CO₂-eq?,WithCaption
+199,337,"How does the inclusion or exclusion of certain mitigation options (e.g., CCS or forest sinks) affect the projected reductions within those models that omit them?",WithCaption_Category
+200,337,To what extent might the graph’s visualization method — specifically the use of layered dark and light bars — clarify or obscure the incremental effort required between stabilization targets?,WithCaption_Category_Keywords
+201,380,How does sea level change vary with latitude across the globe?,NoCaption
+202,380,How does average temperature change in the upper 700 meters of the ocean vary with latitude between 80°S and 80°N?,WithCaption
+203,380,How do the latitude-dependent trends in sea level change compare with the trends in temperature change over the 1955–2003 period?,WithCaption_Category
+204,380,"How does the observed pattern of sea level change (black line) vary with latitude, and are there specific latitudinal bands where sea level rise is particularly pronounced or minimal?",WithCaption_Category_Keywords
+205,380,At which latitudes does the temperature change (°C) reach its highest and lowest values?,NoCaption
+206,380,What latitudinal regions show the highest and lowest concentration of anthropogenic carbon in the upper ocean layer?,WithCaption
+207,380,"In which latitude bands does the temperature change (blue line) exhibit its largest positive deviations, and how does this relate to the corresponding sea level change in those regions?",WithCaption_Category
+208,380,"What relationships or correlations can be observed between the temperature change (blue), anthropogenic carbon distribution (red), and CFC-11 concentration (green) across different latitudes?",WithCaption_Category_Keywords
+209,380,How do anthropogenic carbon levels (mol m²) correlate with latitude?,NoCaption
+210,380,Are there any noticeable correlations between sea level change and temperature change across different latitudes?,WithCaption
+211,380,What is the relationship between the anthropogenic carbon concentration (red line) and sea level change (black line) across different latitudes?,WithCaption_Category
+212,380,"To what extent could the variability in sea level change between latitudes be explained by corresponding variations in upper ocean temperature change, considering the principle of thermal expansion?",WithCaption_Category_Keywords
+213,380,Is there a noticeable pattern in CFC-11 concentrations (pmol m²) across different latitudes?,NoCaption
+214,380,"At which latitudes are the concentrations of CFC-11 highest, and how do these correspond with temperature or sea level changes?",WithCaption
+215,380,"Which variable among temperature change, anthropogenic carbon, and CFC-11 shows the greatest variance across latitude, and what might this suggest about spatial distribution patterns?",WithCaption_Category
+216,380,"How does the central tendency of anthropogenic carbon levels compare across the Southern and Northern Hemispheres, and what might this suggest about emission sources or oceanic uptake patterns?",WithCaption_Category_Keywords
+217,380,What relationship can be observed between sea level change and temperature change across latitudes?,NoCaption
+218,380,How does the sea level change differ between the Southern and Northern Hemispheres over the period 1993 to 2003?,WithCaption
+219,380,"Are there any latitudinal zones where all four variables—temperature change, anthropogenic carbon, CFC-11, and sea level change—show above-average values simultaneously?",WithCaption_Category
+220,380,"Are there any latitudinal clusters where temperature change and anthropogenic carbon increases correspond closely, indicating a possible causal relationship or reinforcing effect?",WithCaption_Category_Keywords
+221,380,"Are there latitudinal zones where all variables (sea level, temperature, anthropogenic carbon, and CFC-11) demonstrate a simultaneous peak or dip?",NoCaption
+222,380,What is the general trend of anthropogenic carbon concentration with increasing latitude?,WithCaption
+223,380,How does the distribution of CFC-11 (green line) between 1930 and 1994 compare to that of anthropogenic carbon since 1750 across latitudes?,WithCaption_Category
+224,380,"What trends or anomalies can be identified in the CFC-11 distribution, and how do these spatial patterns contrast with those of temperature and anthropogenic carbon?",WithCaption_Category_Keywords
+225,380,How does the sea level change at the equator compare to the poles?,NoCaption
+226,380,Do the temperature changes in the upper 700 meters correlate with the levels of anthropogenic carbon or CFC-11 in the same regions?,WithCaption
+227,380,"Which hemisphere shows a greater correlation between temperature increase and sea level rise, based on the chart’s visual trends?",WithCaption_Category
+228,380,"Given the historical periods for each dataset, how might differences in data range (e.g., 1750 vs. 1993) introduce uncertainty or complicate direct comparison across the four variables?",WithCaption_Category_Keywords
+229,380,Do northern hemisphere latitudes generally show higher or lower anthropogenic carbon values than southern hemisphere latitudes?,NoCaption
+230,380,"Which variable—temperature change, anthropogenic carbon, CFC-11, or sea level—shows the greatest variation across latitude?",WithCaption
+231,380,"At which latitudes does the sea level change (black line) deviate most from the general trend, and how do these deviations align with changes in the other three variables?",WithCaption_Category
+232,380,"Could probabilistic reasoning suggest that regions with the most substantial sea level rise might also have a higher likelihood of undergoing continued change, given the magnitude and consistency of observed increases?",WithCaption_Category_Keywords
+233,380,"At what latitude is the highest peak in temperature change observed, and how does this relate to sea level change at the same latitude?",NoCaption
+234,380,How do the data trends near the equator compare to those at higher latitudes for each of the measured variables?,WithCaption
+235,380,"Based on the visual data, how stable is the distribution of anthropogenic carbon across latitudes compared to the more variable patterns in temperature and sea level change?",WithCaption_Category
+236,380,"How can the standard deviation or spread of temperature change be inferred from this average profile, and what might this reveal about variability in upper ocean warming on a latitudinal basis?",WithCaption_Category_Keywords
+237,380,"Which variable shows the steepest change across latitude—temperature change, anthropogenic carbon, or CFC-11 concentrations?",NoCaption
+238,380,"Are there specific latitudinal bands where all four variables—temperature change, anthropogenic carbon, CFC-11, and sea level—simultaneously peak or trough?",WithCaption
+239,380,What can be inferred about potential causal or correlative relationships among the four variables by examining their synchronized rises or falls over specific latitude ranges?,WithCaption_Category
+240,380,"What visualization techniques, such as the use of multiple y-axes and overlaying trend lines, enable simultaneous interpretation of the four different variables, and how might this choice affect clarity or introduce interpretive challenges?",WithCaption_Category_Keywords
+241,407,How does the temperature anomaly change relative to CO₂ concentration in both panels (a) and (b)?,NoCaption
+242,407,How does the regional temperature anomaly in central Europe (panel a) compare to the global temperature anomaly as CO₂ concentration increases?,WithCaption
+243,407,How does the regional maximum daytime temperature anomaly (TXx) scale with CO₂ concentration in central Europe (CEU) compared to central North America (CNA) between 1850 and 2099?,WithCaption_Category
+244,407,How does the temperature anomaly for central Europe (CEU) and central North America (CNA) compare relative to the global mean anomaly across varying CO₂ concentrations?,WithCaption_Category_Keywords
+245,407,Which lines represent the highest temperature anomalies at CO₂ concentrations above 700 ppm in each panel?,NoCaption
+246,407,"What is the effect of different albedo levels (+0.02, +0.04, +0.08, +0.10) on the regional maximum daytime temperature anomaly in central North America (panel b)?",WithCaption
+247,407,What trends can be observed in the response of temperature anomalies to increasing CO₂ concentrations across different albedo and irrigation scenarios?,WithCaption_Category
+248,407,What does the disparity between the solid and dashed lines suggest about regional versus global heat response to increasing CO₂ levels?,WithCaption_Category_Keywords
+249,407,What is the approximate CO₂ concentration when a 4°C temperature anomaly is reached in panel (a) versus panel (b)?,NoCaption
+250,407,At approximately what CO₂ concentration do central Europe and central North America both exceed a 6°C regional temperature anomaly relative to 1850–1870?,WithCaption
+251,407,"Based on the chart, at approximately what CO₂ concentration do temperature anomalies in CEU begin to diverge significantly across the different experimental scenarios?",WithCaption_Category
+252,407,"How might the different albedo scenarios (e.g., ALB02 vs. ALB10) explain variability in regional temperature anomalies under equivalent CO₂ concentrations?",WithCaption_Category_Keywords
+253,407,How do the temperature anomaly trends differ between the solid and dashed line groups in both panels?,NoCaption
+254,407,How does the addition of irrigation alone compare to irrigation combined with albedo modification (+0.10) in reducing temperature anomalies in both regions?,WithCaption
+255,407,"How does the ensemble range (shaded grey area) compare between CEU and CNA, and what might this indicate about variability or uncertainty in regional temperature projections?",WithCaption_Category
+256,407,To what extent does the ensemble range (grey shaded area) reflect uncertainty in temperature anomaly projections across different scenarios?,WithCaption_Category_Keywords
+257,407,What are the differences in the temperature anomalies for the year 2090 across the different projections in each panel?,NoCaption
+258,407,Which experiment (albedo or irrigation-related) shows the greatest mitigation of temperature anomalies relative to the control ensemble mean in both regions?,WithCaption
+259,407,"Which experimental scenario results in the lowest temperature anomaly in 2099 for each region, and what visual evidence supports your conclusion?",WithCaption_Category
+260,407,"How does the irrigation scenario alter temperature anomalies compared to scenarios with increased surface albedo, and what might this indicate about adaptation strategies?",WithCaption_Category_Keywords
+261,407,How consistent are the temperature anomaly projections between the different colored lines in each panel?,NoCaption
+262,407,How do the temperature anomalies projected for the year 2099 differ between central Europe and central North America for the same CO₂ concentration levels?,WithCaption
+263,407,"How does the global mean temperature anomaly (dashed line) compare to regional anomalies in both panels, and what inference can be made regarding regional vs. global sensitivity to CO₂ levels?",WithCaption_Category
+264,407,"What observed patterns emerge in the relationship between temperature anomalies and CO₂ concentrations over time in both regions, particularly after the 2000s?",WithCaption_Category_Keywords
+265,407,"What does the shaded gray region represent, and how does its width change with increasing CO₂ concentration?",NoCaption
+266,407,"Does any of the mitigation scenarios (e.g., irrigation or albedo change) bring the regional temperature anomaly closer to the global mean anomaly?",WithCaption
+267,407,"In terms of descriptive statistics, which region shows a greater spread in temperature anomaly values across scenarios at high CO₂ concentrations (e.g., >800 ppm)?",WithCaption_Category
+268,407,"Do any anomalies or deviations occur in the trajectories from the ensemble mean, and how do these inform potential regional sensitivities to mitigation strategies?",WithCaption_Category_Keywords
+269,407,"In panel (a), at what CO₂ concentrations do the various projections begin to show significant divergence?",NoCaption
+270,407,How do ensemble range uncertainties (grey shaded areas) differ between central Europe and central North America as CO₂ concentrations rise?,WithCaption
+271,407,"What forecasted temperature anomaly does the control ensemble (black line) project for each region by 2099, and how does it compare to the ensemble range?",WithCaption_Category
+272,407,How does the relative performance of the irrigation + ALB10 scenario (green line) compare with individual adaptation strategies like irrigation or albedo modification alone?,WithCaption_Category_Keywords
+273,407,How does the green line labeled “1/REAL5” in panel (a) compare to the same label in panel (b) in terms of overall trend?,NoCaption
+274,407,What general trend is observed between CO₂ concentration and regional temperature anomalies across all experimental conditions?,WithCaption
+275,407,How does the green scenario (irrigation + albedo +0.10) alter the rate of temperature increase compared to the red scenario (albedo +0.10) in both CEU and CNA?,WithCaption_Category
+276,407,"Which region—central Europe or central North America—experiences a more pronounced temperature anomaly increase per unit increase in CO₂ concentration, and what might explain this comparative trend?",WithCaption_Category_Keywords
+277,407,"What pattern can be observed in the positioning of year labels (e.g., 2000, 2030, 2060, 2090) as CO₂ concentration increases?",NoCaption
+278,407,Are there noticeable differences in the effectiveness of albedo modification between central Europe and central North America?,WithCaption
+279,407,"Are there any noticeable inflection points or shifts in the trend of temperature anomalies that appear across one or both regions, and at what CO₂ concentrations do they occur?",WithCaption_Category
+280,407,"How might the variation in ensemble members (shown via shading) impact confidence in future temperature projections, especially post-2050?",WithCaption_Category_Keywords
+281,413,How did the ice thickness anomaly trend change between 1950 and 2000?,NoCaption
+282,413,What general trends in sea ice thickness anomaly are visible across the different models from 1950 to 2000?,WithCaption
+283,413,What general trend is observed in the ice thickness anomaly from 1950 to 2000 across the different models?,WithCaption_Category
+284,413,"How do the trends in annual mean sea ice thickness anomaly compare across the different models throughout the time period shown, and what does this suggest about the consistency of the modeling approaches?",WithCaption_Category_Keywords
+285,413,What is the approximate range of the ice thickness anomaly values observed in the chart?,NoCaption
+286,413,How does the grey curve representing sea ice volume anomaly compare in trend and magnitude with the various colored model-based thickness anomalies?,WithCaption
+287,413,During which time period do the sea ice thickness anomaly and sea ice volume anomaly show the greatest divergence in their patterns?,WithCaption_Category
+288,413,"What approximate year marks the peak in sea ice volume anomaly, and how does this align with the ice thickness anomaly trends across models during that time?",WithCaption_Category_Keywords
+289,413,During which time period did the volume anomaly reach its highest value?,NoCaption
+290,413,During which periods do multiple models and the volume anomaly curve indicate significant increases or decreases in sea ice thickness or volume?,WithCaption
+291,413,Are there consistent correlations between peaks in sea ice thickness anomaly and peaks in sea ice volume anomaly throughout the observed period?,WithCaption_Category
+292,413,To what extent do fluctuations in the ice volume anomaly (grey curve) appear to correlate with the ice thickness anomalies shown by the various colored model lines?,WithCaption_Category_Keywords
+293,413,Around which year did both the ice thickness and volume anomalies begin to decline significantly?,NoCaption
+294,413,"Are there any years where the sea ice volume anomaly reaches its maximum or minimum values, and how do the thickness anomalies from the models behave during those years?",WithCaption
+295,413,"Which model shows the most extreme negative anomaly in sea ice thickness, and in what approximate year does it occur?",WithCaption_Category
+296,413,How does the variability in ice thickness anomalies from 1950 to 2000 reflect potential uncertainty or assumptions in the different modeling approaches used?,WithCaption_Category_Keywords
+297,413,How do the various colored lines representing different data sources or models compare in their depiction of anomalies from 1980 to 2000?,NoCaption
+298,413,Which models show the greatest variability in sea ice thickness anomaly over the observed period?,WithCaption
+299,413,How do the relative performances of the models compare in capturing the sharp decline in ice volume anomaly in the early 1990s?,WithCaption_Category
+300,413,"What period shows the highest spread in model-based sea ice thickness anomalies, and what might this indicate about underlying data dispersion or model disagreement?",WithCaption_Category_Keywords
+301,413,What notable patterns or fluctuations are visible in the ice thickness anomaly data during the 1970s?,NoCaption
+302,413,"How do the anomalies behave during the late 1980s and early 1990s, and is there agreement among the models and the volume anomaly during this time?",WithCaption
+303,413,What periods demonstrate high agreement among the different models with respect to sea ice thickness anomaly trends?,WithCaption_Category
+304,413,How might the observed declining pattern in the volume anomaly after the late 1980s inform potential forecasts or inferences about Arctic sea ice conditions beyond the year 2000?,WithCaption_Category_Keywords
+305,413,How many distinct periods of increasing ice thickness anomaly can be observed in the chart?,NoCaption
+306,413,"Do the sea ice thickness anomalies from all models tend to follow the same general pattern, or do they diverge significantly at certain times?",WithCaption
+307,413,Which decade experienced the highest variability in sea ice thickness anomaly according to the plotted models?,WithCaption_Category
+308,413,"In which decade does the sea ice thickness anomaly appear most stable across models, and how might this be useful as a comparative baseline for evaluating deviations in other periods?",WithCaption_Category_Keywords
+309,413,"At what point in time did the volume anomaly drop below -6 (10³ km³), and how did ice thickness relate to this trend?",NoCaption
+310,413,Are there periods during which the ice volume anomaly shows a clear upward or downward trend not mirrored in the model-based thickness anomalies?,WithCaption
+311,413,How does the magnitude of the sea ice volume anomaly fluctuate relative to changes in thickness anomaly on the left y-axis?,WithCaption_Category
+312,413,How do recurring oscillations or cycles in both volume and thickness anomalies illustrate potential long-term climatic patterns or natural variability?,WithCaption_Category_Keywords
+313,413,Which decade shows the most consistent positive ice thickness anomaly across different data lines?,NoCaption
+314,413,What can be inferred about the relationship between sea ice thickness and volume anomalies in the Arctic Basin based on this chart?,WithCaption
+315,413,Can any cyclical or periodic patterns be inferred from the volume anomaly data throughout the second half of the 20th century?,WithCaption_Category
+316,413,How could differences in anomaly magnitude and direction between thickness and volume be interpreted in terms of relative performance metrics for Arctic sea ice modeling?,WithCaption_Category_Keywords
+317,413,"How do the dotted, dashed, and solid lines differ in their representation of ice thickness or volume anomalies?",NoCaption
+318,413,Is there a noticeable difference in the behavior of sea ice anomalies before and after 1980 according to the models and volume data?,WithCaption
+319,413,"At what points does the volume anomaly cross the zero line, and how do these points correspond with the behavior of the ice thickness anomalies?",WithCaption_Category
+320,413,"What visual elements in the graph, such as line color and dual axes, contribute to the interpretation and comparison of the sea ice thickness and volume anomalies?",WithCaption_Category_Keywords
+321,494,How does land use change for pasture differ between 2030 and 2050 across various socioeconomic pathways?,NoCaption
+322,494,How does pasture land use change by 2050 under the 1.9 W/m² pathways compared to the no-climate-policy baseline?,WithCaption
+323,494,"Which land use category exhibits the greatest median increase in area by 2050 under the 1.9 W/m² sustainability (SSP1) pathway, and what might this suggest about the pathway’s environmental priorities?",WithCaption_Category
+324,494,"How do the projected changes in pasture land by 2050 vary across different SSP climate pathways, and what does this tell us about the relative land-use impacts of each scenario?",WithCaption_Category_Keywords
+325,494,"What is the range of change in energy crop land use by 2050 under the 1.9 W/m² pathways, and how does it compare with others?",NoCaption
+326,494,What trend is observed in the expansion of energy crops by 2050 across the different SSP scenarios?,WithCaption
+327,494,"How do the projected changes in forest area by 2050 differ between the 1.9 W/m² and 2.6 W/m² pathways, and what does the range of projections indicate about the variability among models?",WithCaption_Category
+328,494,"What differences in forest area expansion or decline can be observed between the 1.9 W/m² and 2.6 W/m² pathways in 2050, and how might this relate to differing assumptions in socio-economic development models?",WithCaption_Category_Keywords
+329,494,Which land type shows the largest increase in land use by 2050 under all climate policy scenarios?,NoCaption
+330,494,"Which shared socioeconomic pathway (SSP1, SSP2, or SSP5) is associated with the greatest increase in energy crop area by 2050 within the 1.9 W/m² category?",WithCaption
+331,494,"What trend is observed in pasture land from 2010 to 2050 across climate policy scenarios, and how might this reflect shifts in agricultural or energy demand?",WithCaption_Category
+332,494,"Considering the wide range of potential land-use outcomes across scenarios, what does the variability in boxplot whiskers suggest about the uncertainty associated with each SSP pathway?",WithCaption_Category_Keywords
+333,494,"In the forest category, how do the sustainability (SSP1) pathways compare with fossil-fueled development (SSP5) by 2050?",NoCaption
+334,494,How do food and feed crop areas change under the different climate policy scenarios by 2050?,WithCaption
+335,494,To what extent do the projections under the no-climate-policy baseline differ from those under the 1.5°C (1.9 W/m²) scenarios in terms of energy crop expansion by 2050?,WithCaption_Category
+336,494,"To what extent do the 1.9 W/m² sustainability (SSP1) pathways show greater conversion of pasture into energy crops compared to the fossil-fueled development (SSP5) pathways, and how might this reflect on land-use efficiency?",WithCaption_Category_Keywords
+337,494,"Which scenario results in the greatest reduction in pastureland by 2050, and how does it relate to energy crop expansion?",NoCaption
+338,494,"Between 2030 and 2050, which land type shows the most significant shift in use across all pathways?",WithCaption
+339,494,What differences in land use change for food and feed crops emerge between the SSP1 (sustainability) and SSP5 (fossil-fueled development) scenarios within the 1.9 W/m² pathway group?,WithCaption_Category
+340,494,How do changes in food & feed crop area by 2030 and 2050 correlate with the climate policy stringency in different SSP scenarios?,WithCaption_Category_Keywords
+341,494,What trends can be observed in food & feed crop land use change from 2010 to 2050 under no climate policy?,NoCaption
+342,494,What is the projected change in forest area by 2050 under the sustainability-focused SSP1 scenario within the 1.9 W/m² pathways?,WithCaption
+343,494,"How do the ranges (min-max bars) in projected land use change for forests and energy crops compare by 2050, and what might this suggest about model uncertainty or sensitivity?",WithCaption_Category
+344,494,"What patterns can be observed in the expansion of energy crops under more ambitious climate pathways (e.g. 1.9 W/m²), and how might this influence the trade-offs with pasture and forest areas?",WithCaption_Category_Keywords
+345,494,How do the changes in land use for forests and pasture compare under the 2.6 W/m² pathways by 2050?,NoCaption
+346,494,How does land use for pasture differ between the 2.6 W/m² and 1.9 W/m² pathways by 2050?,WithCaption
+347,494,"In which land category do the 1.9 W/m² pathways show a consistent directional change across all SSP types, and how might this support high-confidence forecasting?",WithCaption_Category
+348,494,"How do the magnitude and spread of land-use transitions in forest and pasture areas under no climate policy scenarios compare to those under climate-constrained pathways, and what implications could this have for climate risk assessments?",WithCaption_Category_Keywords
+349,494,How consistent are the changes in energy crop land use across all four pathway categories by 2050?,NoCaption
+350,494,"In the 1.9 W/m² scenario, what is the range of projected changes in forest area across SSP1, SSP2, and SSP5 by 2050?",WithCaption
+351,494,What does the visual distribution of single SSP pathway markers (+) reveal about model consistency across different land types and scenarios?,WithCaption_Category
+352,494,"In what ways do the highlighted archetype pathways (e.g., LED, S1, S2, S5) diverge from the broader SSP scenario ranges, and what could this indicate about model-based forecasting assumptions?",WithCaption_Category_Keywords
+353,494,Which land category shows the most variability in projections under the 1.9 W/m² pathways by 2050?,NoCaption
+354,494,How do the projections for food and feed crop land under no climate policy by 2050 compare to the sustainability (SSP1) pathway within the 1.9 W/m² scenario?,WithCaption
+355,494,"Under which pathway is the largest decrease in pasture observed by 2050, and what are the implications for global land-use transition under strong climate policy?",WithCaption_Category
+356,494,"Given the range of outcomes for food & feed crop areas under the 1.9 W/m² pathways in 2050, how might one estimate the confidence interval or error margin for future projections in agricultural land allocation?",WithCaption_Category_Keywords
+357,494,"How do different Chapter 2 archetype pathways (e.g., LED, S1, S2, S5) affect forest area change in 2050?",NoCaption
+358,494,What land types exhibit the widest variability in projected changes across SSPs by 2050 in the 1.9 W/m² scenario?,WithCaption
+359,494,What can be inferred about the relative stability of food and feed crop land use compared to energy crop or forest land across different SSPs and radiative forcing scenarios?,WithCaption_Category
+360,494,"What might be a plausible explanation for the observed clustering of outcomes in forest area under the 2.6 W/m² and 1.9 W/m² pathways, and how does this highlight the role of socio-economic assumptions in future land-use trends?",WithCaption_Category_Keywords
+361,502,How has the number of large fires across all regions changed from 1984 to 2011?,NoCaption
+362,502,Which ecoregions show a statistically significant increasing trend in the annual number of large fires?,WithCaption
+363,502,"How does the trend in the number of large fires differ between the Rocky Mountains and the Snake Plain/Columbian Plateau ecoregions, particularly in terms of statistical significance?",WithCaption_Category
+364,502,"How does the rate of increase in the number of large fires over time compare across the different ecoregions, and which regions demonstrate the steepest trendlines?",WithCaption_Category_Keywords
+365,502,Which ecoregion experienced the highest frequency of large fires by the end of the observation period?,NoCaption
+366,502,How does the trend in large fires in the Rocky Mountains compare to that of the Northern Plains?,WithCaption
+367,502,"Which ecoregions show a statistically significant upward trend in large fire incidence, and how might this relate to observed patterns in the fitted black trend lines?",WithCaption_Category
+368,502,"Given that the trendlines are statistically significant at the 10% level for most regions, what can we infer about the confidence in the observed upward patterns in large fires across the western U.S.?",WithCaption_Category_Keywords
+369,502,What trend is observed in the number of large fires in the Rocky Mountains over time?,NoCaption
+370,502,"What observations can be made about the trend line in the Snake Plain/Columbian Plateau region, given that it is not statistically significant?",WithCaption
+371,502,"Based on the bars and trend lines, which ecoregion experienced the most variable annual fire counts over the observed period from 1984 to 2011?",WithCaption_Category
+372,502,"How might the lack of statistical significance in the Snake Plain/Columbian Plateau, Basin and Range, and Mediterranean California indicate higher variability or uncertainty in those regional fire trends?",WithCaption_Category_Keywords
+373,502,How do fire trends in Mediterranean California compare to those in the Warm Deserts?,NoCaption
+374,502,In which ecoregion was the highest number of large fires recorded in a single year during the observed period?,WithCaption
+375,502,"Observing the chart, during which approximate years do all regions collectively show peaks in large fire occurrences, and how is this summarized by the ""All Regions"" panel?",WithCaption_Category
+376,502,"What does the fitting of trend lines imply about the historical consistency or fluctuation in fire occurrences in each ecoregion, and how might that inform future risk assessments?",WithCaption_Category_Keywords
+377,502,Which ecoregions show a consistent upward trend in large fires from 1984 to 2011?,NoCaption
+378,502,"How does the number of large fires in Mediterranean California fluctuate over time, and how does this relate to the trend line?",WithCaption
+379,502,How do the fitted trend lines help in projecting the number of large fires for the next decade in regions such as the Arizona-New Mexico Mountains and Warm Deserts?,WithCaption_Category
+380,502,"To what extent does the aggregate trend for ""All Regions"" reflect the patterns from individual ecoregions, and are some regions disproportionately influencing the total?",WithCaption_Category_Keywords
+381,502,Are there any ecoregions where the number of large fires appears relatively stable throughout the observed years?,NoCaption
+382,502,What does the trend line for “All Regions” indicate about the overall pattern of large fires in the western United States?,WithCaption
+383,502,"What observational differences can be noted in the fire trends between coastal (e.g., Mediterranean California) and inland regions (e.g., Southern Plains)?",WithCaption_Category
+384,502,How do differences in observed patterns of large fires between Northern versus Southern Plains reflect regional variability in fire occurrences over time?,WithCaption_Category_Keywords
+385,502,How does the number of large fires in the Sierra/Klamath/Cascade Mountains correlate with those in the Snake Plain/Columbia Plateau?,NoCaption
+386,502,"Among the ecoregions that are not statistically significant, which one appears to have the most variability in annual fire counts?",WithCaption
+387,502,How does the scale of the y-axis across the various panels influence the perception of relative fire activity among the ecoregions?,WithCaption_Category
+388,502,"Could the variability in bar heights from year to year suggest potential influence of random or unknown environmental factors, and how might that be captured in a probabilistic model?",WithCaption_Category_Keywords
+389,502,During which years do peaks in the number of large fires occur across multiple ecoregions?,NoCaption
+390,502,How does the trend in large fires in the Arizona–New Mexico Mountains compare with that in the Basin and Range?,WithCaption
+391,502,"What could be inferred about the relative performance of fire mitigation or susceptibility in the Basin and Range region compared to the Northern Plains, based on trend slopes and fire counts?",WithCaption_Category
+392,502,What interpretations can be made from how consistently the number of large fires has increased in the Rocky Mountains compared to the relatively flat trend in the Mediterranean California?,WithCaption_Category_Keywords
+393,502,Which ecoregion experienced the fewest large fires over the entire observed period?,NoCaption
+394,502,Which ecoregions had only low levels of fire activity in the early years (1984-1992) but show noticeable increases in later years?,WithCaption
+395,502,"How does the number of large fires in the Sierra/Klamath/Cascade Mountains region compare over time with the Arizona-New Mexico Mountains, and what does this suggest about fire trends in higher elevation areas?",WithCaption_Category
+396,502,How might the peaks and troughs in the data across various ecoregions reflect underlying cyclic or anomalous environmental phenomena?,WithCaption_Category_Keywords
+397,502,How does the geographical distribution of MTBS fires on the central map align with the individual ecoregion fire trends shown in the bar charts?,NoCaption
+398,502,What role might regional differences play in the varying trends of large fires across different ecoregions?,WithCaption
+399,502,"Considering the statistical insignificance in three regions, how should analysts interpret their historical fire trends relative to those with strong significance?",WithCaption_Category
+400,502,"What aspects of data visualization (e.g., color-coding by region, placement of maps and graphs, choice of bar charts) help contextualize and synthesize the expansive geographical and temporal data patterns?",WithCaption_Category_Keywords
+401,604,How does surface temperature change correlate with cumulative carbon dioxide emissions since 1876?,NoCaption
+402,604,How does the surface temperature change since 1850–1900 relate to cumulative CO₂ emissions since 1876 according to the depicted trends?,WithCaption
+403,604,How does the temperature response trend differ between the AR5 RCP8.5 scenario (red line and plume) and the current report’s projections (purple line and plume)?,WithCaption_Category
+404,604,"How do the ranges indicated by the red and purple shaded plumes reflect the uncertainty or variability in projected temperature change for a given cumulative CO₂ emission, and what might account for these differences?",WithCaption_Category_Keywords
+405,604,What is the projected surface temperature change by the year 2060 according to the red trajectory?,NoCaption
+406,604,What differences can be observed between the mean temperature response from Earth System Models (ESMs) and observed data?,WithCaption
+407,604,What can be inferred about the uncertainty of temperature projections from the width of the shaded plumes for both AR5 and the current report?,WithCaption_Category
+408,604,"What does the purple diamond representing the 2010 observation reveal about the alignment between observed data and modeled projections, in terms of both temperature change and cumulative emissions?",WithCaption_Category_Keywords
+409,604,At what cumulative carbon dioxide emissions level is a 1.5°C surface temperature increase expected to occur?,NoCaption
+410,604,"How does the observed temperature in 2010 and 2017 compare to the modeled projections, and what do the purple diamond markers indicate?",WithCaption
+411,604,"At approximately what cumulative CO₂ emissions does the observed temperature change reach 1.1°C, and how does this compare to the projections?",WithCaption_Category
+412,604,"How does the rate of surface temperature change relative to cumulative CO₂ emissions appear to change over time, and what pattern can be inferred about climate sensitivity?",WithCaption_Category_Keywords
+413,604,How do the observed historic warming data compare with the projected mean model pathways?,NoCaption
+414,604,"What is the significance of the red shaded plume, and how wide is the range of projections under the RCP8.5 scenario?",WithCaption
+415,604,How do the observed temperature anomalies (black and purple diamonds) align with the modeled historical warming lines from CMIP5 and AR5?,WithCaption_Category
+416,604,Can the difference in historical warming between the CMIP5 models (thin black line) and observed estimates (thin blue line) suggest any systematic model bias or uncertainty in historical temperature reconstructions?,WithCaption_Category_Keywords
+417,604,What is the estimated cumulative carbon dioxide emission range corresponding to a 2.0°C temperature rise?,NoCaption
+418,604,"How does the temperature increase per cumulative CO₂ emissions vary between the different model ranges (red, purple, black lines)?",WithCaption
+419,604,What trend can be observed in surface temperature change relative to cumulative CO₂ emissions based on the observed historic warming (thin black and blue lines)?,WithCaption_Category
+420,604,How does the assumed linear temperature increase of 0.2°C per decade used for estimating the 2017 value introduce uncertainty or probabilistic reasoning into projecting near-term warming?,WithCaption_Category_Keywords
+421,604,How does the uncertainty range (shaded areas) change as cumulative CO₂ emissions increase?,NoCaption
+422,604,"What do the dotted black lines represent, and how are they relevant to the concept of a remaining carbon budget for limiting warming to 1.5°C?",WithCaption
+423,604,"Looking at the trajectory of the RCP8.5 scenario, in which approximate decade is a 2°C warming predicted to be reached, and under what cumulative emissions level?",WithCaption_Category
+424,604,"To what extent do the dotted black lines marking the remaining carbon budget for 1.5°C imply a limit or threshold crossing, and how might Earth system feedbacks affect this threshold?",WithCaption_Category_Keywords
+425,604,What does the placement of the 2017 diamond point suggest about observed temperature change relative to the model projections?,NoCaption
+426,604,How does the assumed temperature increase of 0.2°C per decade contribute to the placement of the 2017 hollow purple diamond?,WithCaption
+427,604,What probabilistic insight can be gained from the overlap between the 66–84% TCRE range and the observed data points?,WithCaption_Category
+428,604,What inference can be drawn from the apparent linear relationship between cumulative emissions and temperature change in the AR5 model mean projections?,WithCaption_Category_Keywords
+429,604,How do the 66–84% TCRE and 33–67% TCRE ranges differ in predicting future temperature outcomes?,NoCaption
+430,604,"What is the role of non-CO₂ forcers in the temperature projections shown, and how are they incorporated into the model outputs?",WithCaption
+431,604,How does the 2010 historical temperature estimate based on a 0.97°C anomaly compare to the 2020 and 2030 projections in the RCP8.5 scenario?,WithCaption_Category
+432,604,"How consistent is the purple shaded TCRE range compared to the observed averages and modeled scenarios, and what does this indicate about confidence intervals in temperature response estimates?",WithCaption_Category_Keywords
+433,604,In which decade does the red projection path suggest the 1.5°C threshold will be crossed?,NoCaption
+434,604,"Based on the graph, at approximately what cumulative CO₂ emissions level is a 2°C temperature rise expected under the RCP8.5 scenario?",WithCaption
+435,604,"Based on the dotted black lines for remaining carbon budgets, what cumulative CO₂ emissions appear to correspond to the 1.5°C warming threshold?",WithCaption_Category
+436,604,How significant is the difference between the CMIP5-based GMST estimate (thin black line) and the observed dataset (blue line) in the context of determining remaining carbon budgets?,WithCaption_Category_Keywords
+437,604,How have surface temperatures changed from 1950 to 2000 according to the observed data shown?,NoCaption
+438,604,How do the 66–84% and 33–67% TCRE (Transient Climate Response to cumulative CO₂ Emissions) ranges compare in predicting temperature outcomes?,WithCaption
+439,604,"How does the inclusion or exclusion of Earth system feedbacks, as noted in the caption, potentially impact interpretations of the remaining carbon budget?",WithCaption_Category
+440,604,"Based on the proximity of the observed data points to the TCRE median line, how reliable might future projections be under scenarios with continued emissions?",WithCaption_Category_Keywords
+441,658,What is the estimated tariff reduction range between 2012 and 2015?,NoCaption
+442,658,What is the estimated percentage range of cost reductions for CSP plants by 2025 compared to 2012 levels?,WithCaption
+443,658,"What is the projected range of tariff reductions for CSP plants from 2012 to 2025, and how does this compare to the reduction already achieved by 2015?",WithCaption_Category
+444,658,How does the expected range of tariff reductions from 2012 to 2025 reflect the variability and uncertainty in future CSP plant cost predictions?,WithCaption_Category_Keywords
+445,658,How does the chart represent the transition from validated proven improvement measures to a conservative outlook?,NoCaption
+446,658,Which three main drivers are identified for tariff reductions in CSP plants between 2012 and 2025?,WithCaption
+447,658,"How do economies of scale contribute to the expected Levelized Cost of Electricity (LCOE) reduction by 2025, compared to cost and efficiency improvements?",WithCaption_Category
+448,658,"In what way do the overlapping contributions of cost, efficiency, and economies of scale in the right panel impact the total projected cost reduction by 2025, and what assumptions might underlie these overlaps?",WithCaption_Category_Keywords
+449,658,Which years show the highest and lowest projected tariff levels?,NoCaption
+450,658,How much of the total LCOE reduction by 2025 is attributed to cost and efficiency improvements versus economies of scale?,WithCaption
+451,658,"According to the chart, what are the minimum and maximum cumulative point reductions expected by 2025 from cost, efficiency, and economies of scale combined?",WithCaption_Category
+452,658,"Given the 5–30% cost reduction attributed to economies of scale in 2015, how might a probabilistic model help forecast potential cost savings for future CSP projects?",WithCaption_Category_Keywords
+453,658,What are the main drivers for tariff reduction noted between 2015 and 2025?,NoCaption
+454,658,"During which time period are ""validated proven improvement measures"" expected to contribute to tariff reductions?",WithCaption
+455,658,"What does the overlap in cost, efficiency, and economies of scale imply about the additive effect of these drivers on total LCOE reduction?",WithCaption_Category
+456,658,How does the transition from “Validated Proven Improvement Measures” to “Conservative Outlook” around 2015 indicate a shift in confidence or certainty about further cost reduction projections?,WithCaption_Category_Keywords
+457,658,How much tariff reduction is attributed to economies of scale in the right-hand chart?,NoCaption
+458,658,What is the estimated range of tariff reductions specifically for the year 2020?,WithCaption
+459,658,How does the trend in estimated tariff reductions from 2012 to 2025 reflect a shift in the drivers from validated improvements to a more conservative outlook?,WithCaption_Category
+460,658,"What is the relative contribution of efficiency (10–15 percentage points) to overall LCOE reduction compared to cost and economies of scale, and what does this imply about the most impactful levers for reducing CSP costs?",WithCaption_Category_Keywords
+461,658,What is the combined contribution of cost and efficiency improvements to the 2025 LCOE reduction?,NoCaption
+462,658,How does the expected cost of CSP plants in 2015 compare to the cost in 2012?,WithCaption
+463,658,"Which component—cost, efficiency, or economies of scale—has the widest range of possible contributions to LCOE reduction by 2025?",WithCaption_Category
+464,658,"How do the estimated 40–55% total tariff reductions by 2025 compare to earlier projections in 2015 and 2020, and what trends or patterns can be identified in the rate of cost decline over time?",WithCaption_Category_Keywords
+465,658,How does the contribution of efficiency improvements compare with that of cost reductions in lowering tariffs by 2025?,NoCaption
+466,658,"What does the overlapping of reduction ranges for cost, efficiency, and economies of scale imply about the total contribution to cost reduction in 2025?",WithCaption
+467,658,"Based on the chart, during which time period (2012–2015, 2015–2020, or 2020–2025) is the greatest range of expected tariff reduction observed?",WithCaption_Category
+468,658,To what extent do the error bands (ranging tariffs across years) suggest possible fluctuations or volatility in the expected cost trajectories for CSP plants?,WithCaption_Category_Keywords
+469,658,What is the estimated LCOE percentage range for 2025 compared to the first large-scale plants?,NoCaption
+470,658,"According to the chart, which driver contributes the most to the overall cost reductions expected by 2025?",WithCaption
+471,658,What does the narrowing of the blue bars over time suggest about the anticipated variability or uncertainty in cost reductions?,WithCaption_Category
+472,658,How can we interpret the difference between the cumulative estimated reductions (28–37%) and the final LCOE reduction (45–60%)—might there be additional contributing factors not yet quantified?,WithCaption_Category_Keywords
+473,658,Which year marks the beginning of the conservative outlook in the left-hand chart?,NoCaption
+474,658,What is the conservative outlook for LCOE of CSP plants in 2025 in terms of percentage of the 2012 value?,WithCaption
+475,658,"To what extent might economies of scale alone reduce LCOE by 2025, and how does this compare with the range of reductions from cost improvements?",WithCaption_Category
+476,658,"What descriptive statistics could help summarize the distribution of estimated reductions across the years, and how could measures like standard deviation or interquartile range inform risk assessments?",WithCaption_Category_Keywords
+477,658,How do the visual elements (arrows and colored bars) communicate changes in tariff reduction over time?,NoCaption
+478,658,How do cost and efficiency improvements contribute collectively to point reductions in LCOE from first large-scale CSP plants?,WithCaption
+479,658,What probabilistic insights can be drawn from the declining range of the orange bands and blue bars between 2012 and 2025?,WithCaption_Category
+480,658,"Based on the visualization, how might one construct a forecasting model to simulate future CSP costs accounting for uncertainty in technological, financial, and scaling factors?",WithCaption_Category_Keywords
+481,736,How does gas saturation distribution change over time from 2 years to 200 years as shown in the top row of charts?,NoCaption
+482,736,"How does the radial extent of gas saturation change between 2, 20, and 200 years of CO₂ injection?",WithCaption
+483,736,"How does the radial extent of CO₂ gas saturation change from 2 to 200 years, and what does this suggest about the spread rate over time?",WithCaption_Category
+484,736,"How does the radial extent and vertical distribution of CO₂ gas saturation evolve between 2, 20, and 200 years, and what patterns suggest changes in dispersion or mobility over time?",WithCaption_Category_Keywords
+485,736,At what depth and radial distance is the maximum gas saturation (0.8) observed after 20 years?,NoCaption
+486,736,"What trends can be observed in the vertical distribution of gas saturation over time, especially from 2 to 200 years?",WithCaption
+487,736,"At what time point does the transition from gas-phase CO₂ dominance to dissolved CO₂ become evident, based on the six subplots?",WithCaption_Category
+488,736,"What can be inferred about the long-term dissolution process of CO₂ into the aqueous phase between 200, 2000, and 4000 years, based on the spread and depth of the mass fraction contours?",WithCaption_Category_Keywords
+489,736,How does the radial extent of gas saturation increase from 2 years to 200 years?,NoCaption
+490,736,How does the gas saturation vary with depth at the end of the injection period (20 years) compared to 200 years post-injection?,WithCaption
+491,736,"How does the vertical penetration of CO₂ gas change over the first 200 years, and what role might vertical permeability play in this trend?",WithCaption_Category
+492,736,"How does the observed increase in gas saturation near shallow depths over time relate to the directional differences in permeability, and might this imply preferential flow pathways?",WithCaption_Category_Keywords
+493,736,How does the pattern of CO₂ aqueous mass fraction differ between 200 years and 4000 years in the bottom row?,NoCaption
+494,736,At what time during the simulation does the dissolved CO₂ appear to begin significantly penetrating deeper into the formation?,WithCaption
+495,736,"Comparing the plots at 2000 and 4000 years, how does the distribution of dissolved CO₂ alter over time, and what might this suggest about long-term mixing and diffusion?",WithCaption_Category
+496,736,"Given the visual shift in the gas saturation profile after injection ceases at 20 years, what does the continued change until 200 years imply about the residual CO₂ migration or trapping mechanisms?",WithCaption_Category_Keywords
+497,736,What differences in CO₂ aqueous mass fraction distribution are observed at a depth of -20 meters across the different timeframes?,NoCaption
+498,736,How does the maximum mass fraction of dissolved CO₂ evolve from 200 to 4000 years?,WithCaption
+499,736,"Based on the color gradients in the gas saturation plots, which time point shows the greatest heterogeneity in saturation levels, and what could explain this variation?",WithCaption_Category
+500,736,"How does the apparent increase in the depth range of dissolved CO₂ mass fraction over time reflect on the system's capacity to store CO₂ securely, considering probabilistic risks of leakage or re-mobilization?",WithCaption_Category_Keywords
+501,736,How does the shape of the CO₂ plume evolve over time in terms of both depth and radial spread?,NoCaption
+502,736,What is the difference in the spatial distribution between free-phase CO₂ (gas saturation) and dissolved CO₂ (aqueous phase) over time?,WithCaption
+503,736,How does the location and intensity of maximum CO₂ aqueous mass fraction evolve between 200 and 4000 years?,WithCaption_Category
+504,736,"What degree of vertical stratification in the dissolved CO₂ profiles can be observed at different time steps, and how might this be explained by variations in density-driven convection or molecular diffusion?",WithCaption_Category_Keywords
+505,736,At what time scale does the CO₂ aqueous mass fraction begin to penetrate deeper below sea level?,NoCaption
+506,736,How does the plume of dissolved CO₂ change in shape and extent between 2000 and 4000 years?,WithCaption
+507,736,"At 200 years, how does the radial distribution of gas saturation compare to the corresponding aqueous CO₂ mass fraction, and what insight does this provide about the transition between storage mechanisms?",WithCaption_Category
+508,736,"To what extent do the changes in the color gradients (mass fraction) between 2000 and 4000 years suggest that the CO₂ plume is reaching equilibrium, and how reliably can this be forecasted from the simulation?",WithCaption_Category_Keywords
+509,736,Which region (depth and radial distance) shows the highest aqueous mass fraction (0.045) after 2000 years?,NoCaption
+510,736,What does the difference in vertical versus horizontal spread of saturation and dissolution indicate about the permeability anisotropy of the formation?,WithCaption
+511,736,"What relationship, if any, can be inferred between radial distance and depth with respect to the stability or dissolution of CO₂ over thousands of years?",WithCaption_Category
+512,736,What does the comparison of gas saturation after 200 years and dissolved CO₂ mass fraction after 200 years reveal about the transition between free-phase and dissolved-phase storage modes?,WithCaption_Category_Keywords
+513,736,How do the zones of high CO₂ concentration in aqueous form shift from 200 to 4000 years?,NoCaption
+514,736,Around what depth does the highest gas saturation tend to concentrate during and shortly after the injection period?,WithCaption
+515,736,How might one use the information from the CO₂ aqueous-phase mass fraction plots to predict long-term storage security in deep saline formations?,WithCaption_Category
+516,736,"How does the gas saturation threshold (e.g., 0.05) correlate with the extent of dissolved CO₂ over time, and what does this imply about residual trapping versus solubility trapping mechanisms?",WithCaption_Category_Keywords
+517,736,What can be inferred about the stability or movement of CO₂ in geological formations based on the transitions across the charts?,NoCaption
+518,736,Does the dissolved CO₂ distribution suggest increased mixing or diffusion over longer timescales beyond 2000 years?,WithCaption
+519,736,What are the key visual cues in the figure that indicate the decreasing importance of gas saturation and increasing dominance of dissolved phases over time?,WithCaption_Category
+520,736,"Based on the observed gas saturation and dissolution profiles, how might uncertainties in parameters such as permeability or temperature affect long-term CO₂ behavior predictions in this model?",WithCaption_Category_Keywords
+521,758,How does the contribution of solar energy to electricity generation change over time from 2030 to 2100 across all scenarios?,NoCaption
+522,758,How does electricity generation from solar energy vary across the different pathway archetypes in 2100?,WithCaption
+523,758,How does electricity generation from solar energy in the illustrative pathways compare to the interquartile range of pathways consistent with limited overshoot of 1.5°C warming by 2100?,WithCaption_Category
+524,758,"How does the projected median electricity generation from different fuel types in 2100 compare to the 2015 reference level, and which types show the greatest deviation across scenarios?",WithCaption_Category_Keywords
+525,758,Which fuel type shows the highest projected increase in electricity generation by 2100 according to the REMIND-MAgPIE 1.5 scenario?,NoCaption
+526,758,In which illustrative pathway does biomass with CCS contribute significantly to electricity generation by 2100?,WithCaption
+527,758,"Which energy sources exhibit the largest variability in projected electricity generation across the limited overshoot pathways (as represented by the box plot whiskers in panel b), particularly in 2100?",WithCaption_Category
+528,758,"What patterns of variation can be observed in the interquartile ranges and maximum values for solar and wind power generation by 2100, and what might these suggest about their future potential and uncertainty?",WithCaption_Category_Keywords
+529,758,How does the electricity generation from fossil fuels without CCS compare with that from fossil fuels with CCS over time?,NoCaption
+530,758,How does the electricity generation from fossil fuels without CCS evolve from 2030 to 2100 across the different scenarios?,WithCaption
+531,758,"In panel (a), which illustrative pathway shows the highest total electricity generation by 2100, and how does its composition of energy sources differ from the others?",WithCaption_Category
+532,758,How does the relative contribution of fossil fuels (with and without CCS) to electricity generation change over time (2030–2100) across the four illustrative pathway archetypes in panel (a)?,WithCaption_Category_Keywords
+533,758,In which scenarios does nuclear energy remain a significant contributor to electricity generation by 2100?,NoCaption
+534,758,"According to panel (b), which fuel types show the widest range of projected electricity generation for 2100?",WithCaption
+535,758,"Based on panel (b), how does the IEA’s Faster Transition Scenario compare to the median values of no/low overshoot pathways for fossil fuels without CCS in 2050?",WithCaption_Category
+536,758,"In what ways do the scenarios differ in the proportion of electricity generated from biomass (with and without CCS), and how is this variability reflected in the statistical dispersion shown in panel (b)?",WithCaption_Category_Keywords
+537,758,How do the projections for biomass with CCS differ from those for biomass without CCS over time?,NoCaption
+538,758,Which energy sources surpass the 2015 reference level (dashed line) most frequently across the scenarios in panel (a)?,WithCaption
+539,758,What trends can be observed from 2030 to 2100 in the deployment of wind and solar electricity across the illustrative pathways in panel (a)?,WithCaption_Category
+540,758,"To what extent do the illustrative scenarios (S1, S2, S5, LED) fall within, or outside, the interquartile and full ranges depicted for pathways that limit warming to 1.5°C with no or limited overshoot?",WithCaption_Category_Keywords
+541,758,"In panel (b), which fuel type exhibits the highest variability in electricity generation projections by 2100?",NoCaption
+542,758,What does the comparison between pathways in panel (b) reveal about the role of solar energy in limiting warming to 1.5°C?,WithCaption
+543,758,"Which pathways in panel (a) are projected to rely most heavily on fossil fuels without CCS in 2100, and how does this compare to the 2015 reference line?",WithCaption_Category
+544,758,"How does the distribution of electricity generation for solar power in 2100, particularly its wide range and high maximum, reflect probabilistic uncertainty or potential for extreme outcomes?",WithCaption_Category_Keywords
+545,758,How does the projected electricity generation by wind energy evolve from 2030 to 2100 across different scenarios?,NoCaption
+546,758,Which illustrative pathway scenario shows the greatest increase in wind energy generation from 2030 to 2100?,WithCaption
+547,758,"In panel (b), which energy type is projected to experience the greatest increase in median electricity generation by 2100, and how is this reflected in the pathway archetypes?",WithCaption_Category
+548,758,What does the comparison between the different fuel types in terms of projected median values and spread suggest about the relative consistency or volatility in modeling outcomes across scenarios?,WithCaption_Category_Keywords
+549,758,Which scenario in panel (a) shows the greatest reliance on renewable energy sources by 2100?,NoCaption
+550,758,How does the IEA’s Faster Transition Scenario compare to the illustrative pathways in terms of diversification of energy sources in 2050?,WithCaption
+551,758,"Among the illustrative pathways, which one maintains the lowest total electricity generation across the three time points, and what might this suggest about the scenario's demand assumptions?",WithCaption_Category
+552,758,"How does the level of electricity generation from nuclear sources vary among the scenarios, and what can be inferred from the relatively narrower range of values shown in panel (b)?",WithCaption_Category_Keywords
+553,758,How does the 2015 reference line (dotted line) compare with the projected total electricity generation in 2100 across all scenarios?,NoCaption
+554,758,What differences can be observed in the use of fossil fuels with CCS between the S1 and S5 pathways by 2100?,WithCaption
+555,758,How do nuclear energy contributions to electricity generation compare across the four pathway archetypes and the IEA Faster Transition Scenario by 2050?,WithCaption_Category
+556,758,"What implications can be drawn from the number of data points exceeding the plotted scale for certain fuel types, particularly in solar, and how might this affect interpretations of the pathways' feasibility?",WithCaption_Category_Keywords
+557,758,"In panel (b), which fuel type consistently shows the lowest median electricity generation projection over time?",NoCaption
+558,758,How consistent are the projections for nuclear energy generation across all scenarios depicted in panel (b)?,WithCaption
+559,758,"To what extent does the distribution of electricity generation from biomass with CCS in panel (b) fall below the 2015 reference level, and what does this indicate about its expected role in future energy pathways?",WithCaption_Category
+560,758,How does the use of box plots and marker symbols in panel (b) aid in differentiating the pathway archetypes and in conveying uncertainty and central tendency across fuel types and time points?,WithCaption_Category_Keywords
+561,869,What is the approximate range of cooling over land temperatures represented by the land pollen data?,NoCaption
+562,869,How do the simulated surface air temperature changes over land compare with those over the oceans in the 30°S to 30°N band according to different model types?,WithCaption
+563,869,How do the model results using prescribed SSTs (green circles) compare to those using coupled atmosphere-mixed layer ocean models (blue squares) in terms of relative surface temperature change over land and ocean?,WithCaption_Category
+564,869,"How does the relationship between land and ocean cooling differ between models using prescribed SSTs and those using computed SSTs, and what might this imply about model sensitivity or assumptions?",WithCaption_Category_Keywords
+565,869,Which continent shows the highest frequency of temperature data observations in the land pollen dataset?,NoCaption
+566,869,What differences can be observed between models using prescribed SSTs and those using computed SSTs in terms of land and ocean cooling?,WithCaption
+567,869,What does the linear relationship in the center panel suggest about the correlation between land and ocean cooling during the Last Glacial Maximum across different models?,WithCaption_Category
+568,869,"What patterns can be observed in the central panel regarding the clustering of EMIC model results compared to full climate models, and how might this impact their comparability or inferred credibility?",WithCaption_Category_Keywords
+569,869,How does the number of land pollen data points vary as cooling over land increases?,NoCaption
+570,869,How does the ocean cooling estimated from alkenone data vary across different ocean basins?,WithCaption
+571,869,"Which model types (prescribed SSTs, computed SSTs, or EMIC models) align more closely with the land pollen data and ocean alkenone data shown in the upper and right panels?",WithCaption_Category
+572,869,"How closely do the model simulations align with the pollen and alkenone-derived palaeo-data, and what are the possible sources of discrepancy considering the spatial mismatch noted in the caption?",WithCaption_Category_Keywords
+573,869,Which ocean basin has the most data points in the ocean alkenone records across all cooling ranges?,NoCaption
+574,869,"What range of cooling over land is indicated by the pollen data, and how is this range distributed among different regions like America, Africa, and Indonesia-Pacific?",WithCaption
+575,869,How does the variation in model output for land cooling compare with the observed estimates from land pollen data in different regions?,WithCaption_Category
+576,869,"Given the distribution of SST changes across different ocean basins in the right panel, what might explain the larger representation of data from the Atlantic and Indian Oceans compared to the Pacific?",WithCaption_Category_Keywords
+577,869,What is the maximum cooling over oceans recorded in the ocean alkenone data?,NoCaption
+578,869,How closely do the EMIC model simulations match the observed relationships between land and ocean cooling?,WithCaption
+579,869,"Based on the number of ocean alkenone data points, which tropical ocean region (Indian, Atlantic, Pacific) contributed most to the SST reconstruction used for comparison?",WithCaption_Category
+580,869,"Is there a statistically meaningful alignment between the regression line through the model results and the range of palaeo-data estimates, and how might this affect our confidence in model performance?",WithCaption_Category_Keywords
+581,869,How does the number of ocean alkenone records change with increasing levels of ocean cooling?,NoCaption
+582,869,What does the linear trend suggested in the center panel indicate about the relationship between land and ocean cooling in the tropics?,WithCaption
+583,869,"What probabilistic inferences can be made from the clustering of certain models (e.g., models 6 and 7 of prescribed SSTs) near one another on the central graph?",WithCaption_Category
+584,869,"What insights can be derived about regional variability in palaeo-temperatures from the upper panel, where extreme values are attributed to specific locations such as the Indonesia-Pacific and South America?",WithCaption_Category_Keywords
+585,869,"In the central scatter plot, how do the trends differ between models using prescribed SSTs and those using computed SSTs?",NoCaption
+586,869,How do the number of data points (nb data) in palaeo-records over land and ocean influence our confidence in the temperature reconstructions?,WithCaption
+587,869,"Which ocean regions show the greatest SST cooling according to the alkenone data, and how is this reflected in the computed SST models?",WithCaption_Category
+588,869,"How might the averaging of model results over the entire tropical zone, rather than proxy-specific locations, introduce uncertainty or bias into the model-data comparison?",WithCaption_Category_Keywords
+589,869,Which model number demonstrates the greatest cooling over both land and ocean in the central plot?,NoCaption
+590,869,"What disparities exist between model simulations and palaeo-data estimates, and how might regional variation in data influence these discrepancies?",WithCaption
+591,869,"Considering the EMIC models (red diamonds) include a dynamical ocean, how do their outputs differ from the atmosphere-mixed layer ocean models in terms of land-ocean cooling ratios?",WithCaption_Category
+592,869,What does the variance in the number of palaeo-data points across different bins in the top and right panels suggest about the spatial representativeness and potential reliability of the temperature reconstructions?,WithCaption_Category_Keywords
+593,869,"How many EMIC model data points are shown in the central scatter plot, and where are they positioned relative to the others?",NoCaption
+594,869,Which models show the greatest and least divergence from the palaeo-data trends for both land and ocean temperature changes?,WithCaption
+595,869,"Are there any models whose outputs significantly deviate from the linear trend line in the center graph, and what might this indicate about their assumptions or configurations?",WithCaption_Category
+596,869,"To what extent do the models simulate greater cooling over land compared to ocean, and how consistent is this pattern across different modeling approaches?",WithCaption_Category_Keywords
+597,869,Do model points using computed SSTs show a higher or lower cooling over oceans than those using prescribed SSTs?,NoCaption
+598,869,"How might averaging model results across the entire tropical domain, rather than at specific proxy-data locations, impact the model/data comparison?",WithCaption
+599,869,"In what ways might averaging model results across the entire tropical band, instead of comparing to specific proxy-location data, introduce bias into the model/data comparison as cautioned in the caption?",WithCaption_Category
+600,869,"Considering the differences in symbol shapes and model types represented in the central panel, how might the inclusion of dynamic ocean models (diamonds) alter the trajectory or slope of the plotted relationship between ocean and land cooling?",WithCaption_Category_Keywords
+601,1205,Which climate model predicts the highest temperature increase by the year 2100 under the A2 scenario?,NoCaption
+602,1205,How do the projected globally averaged temperature changes differ between the A2 and B2 SRES scenarios over the 21st century?,WithCaption
+603,1205,"Under the A2 scenario, which model projects the highest globally averaged temperature change by 2100, and how does it compare to the same model under the B2 scenario?",WithCaption_Category
+604,1205,"How does the rate of globally averaged temperature increase differ between the A2 and B2 simulation scenarios over time, and what might this imply about emission trajectory assumptions?",WithCaption_Category_Keywords
+605,1205,"Under the B2 scenario, which model shows the least change in precipitation by 2100?",NoCaption
+606,1205,"Which model under the A2 scenario shows the highest temperature change by 2100, and how does it compare to the same model under the B2 scenario?",WithCaption
+607,1205,How do the trends in precipitation change differ between the A2 and B2 scenarios across the model simulations?,WithCaption_Category
+608,1205,"What patterns of variability and dispersion among the models are observed in temperature change projections under scenario A2, and how might this reflect underlying uncertainty in climate modeling?",WithCaption_Category_Keywords
+609,1205,How does the general trend of temperature change differ between the A2 and B2 scenarios?,NoCaption
+610,1205,How does the range of projected precipitation change compare between the A2 and B2 scenarios?,WithCaption
+611,1205,What is the approximate range of temperature change projections in 2100 under both the A2 and B2 scenarios?,WithCaption_Category
+612,1205,"Under both A2 and B2 scenarios, is there a consistent trend across models in precipitation change, or do some models display anomalies or erratic deviations from overall trends?",WithCaption_Category_Keywords
+613,1205,Which models show the most consistent patterns in precipitation change across both A2 and B2 scenarios?,NoCaption
+614,1205,Are there any models that consistently predict lower temperature and precipitation changes across both scenarios?,WithCaption
+615,1205,"Which model shows the most consistent increase in precipitation under both A2 and B2 scenarios, and how is this consistency reflected in the chart?",WithCaption_Category
+616,1205,"How do the maximum projected temperature changes by 2100 differ between the A2 and B2 pathways, and what does this suggest about the relative sensitivity of models to scenario assumptions?",WithCaption_Category_Keywords
+617,1205,How does the rate of temperature change compare to the rate of precipitation change within each emission scenario?,NoCaption
+618,1205,What trends can be observed in the temperature change data from 1990 to 2100 under the A2 scenario?,WithCaption
+619,1205,At what point in time does the temperature change under the A2 scenario begin to diverge significantly from the B2 scenario for most models?,WithCaption_Category
+620,1205,"Which models show the greatest deviation from the ensemble mean for precipitation change under the A2 scenario, and how might this contribute to probabilistic uncertainty in regional forecasts?",WithCaption_Category_Keywords
+621,1205,Are there any models that predict a decrease in precipitation at any time between 1990 and 2100?,NoCaption
+622,1205,"How do the variability and spread of model predictions evolve over time, particularly after 2050, in both temperature and precipitation projections?",WithCaption
+623,1205,"Are there any models that predict a temporary decrease in precipitation or temperature at any point under either scenario, and if so, which?",WithCaption_Category
+624,1205,Can the observed clustering of temperature change projections under scenario B2 indicate a more constrained or stable trajectory compared to scenario A2?,WithCaption_Category_Keywords
+625,1205,At approximately what time do the temperature changes under the A2 scenario begin to significantly diverge between models?,NoCaption
+626,1205,"Which scenario—A2 or B2—shows a steeper increase in globally averaged precipitation, and what could this imply?",WithCaption
+627,1205,How does inter-model variability in temperature projections evolve from 1990 to 2100 under each scenario?,WithCaption_Category
+628,1205,"In assessing future climate behavior, how do the magnitudes of forecasted precipitation change compare to temperature change across the two SRES scenarios?",WithCaption_Category_Keywords
+629,1205,Which model displays the greatest variability in precipitation change under the A2 scenario?,NoCaption
+630,1205,How do the models agree or diverge in their projections of precipitation change under the B2 scenario?,WithCaption
+631,1205,"Under the B2 scenario, which model indicates the least temperature increase by 2100, and how does it compare with precipitation change in the same model?",WithCaption_Category
+632,1205,"Based on the trends shown, which scenario appears to reach a faster rate of change in temperature and precipitation metrics, and how early does this divergence begin?",WithCaption_Category_Keywords
+633,1205,How do the projected temperature increases under the B2 scenario compare in magnitude to those under the A2 scenario by the end of the century?,NoCaption
+634,1205,"In the A2 scenario, which models display significant deviation from the others in terms of temperature change by the end of the century?",WithCaption
+635,1205,"What patterns can be observed in the precipitation change projections under scenario A2, and do any models exhibit non-monotonic trends?",WithCaption_Category
+636,1205,How might the relative consistency or divergence among model outputs influence confidence levels in climate projections for both temperature and precipitation under scenarios A2 and B2?,WithCaption_Category_Keywords
+637,1205,Which model shows a relatively steady and linear increase in both temperature and precipitation over the entire period across both scenarios?,NoCaption
+638,1205,"Based on the visualized data, how does temperature change appear to correlate with precipitation change over time for each scenario?",WithCaption
+639,1205,"Based on the visual slope of curves, which scenario suggests a sharper rate of temperature increase over time, and what does this imply for long-term projections?",WithCaption_Category
+640,1205,What do the apparent increasing trends in both temperature and precipitation under both scenarios imply about the long-term global climate patterns as modeled by these simulations?,WithCaption_Category_Keywords
+641,1294,How do observed temperature anomalies compare with model predictions for each decade from 1930 to 2000?,NoCaption
+642,1294,How do the observed decadal mean surface temperature anomalies compare with the hindcast values across the decades shown?,WithCaption
+643,1294,How do the observed decadal temperature anomalies compare to the ensemble mean hindcasts (green line) across different decades?,WithCaption_Category
+644,1294,How does the variability (as indicated by the length of error bars representing 5–95% confidence intervals) in hindcast temperature anomalies change over time across different decades?,WithCaption_Category_Keywords
+645,1294,Which decade shows the highest observed temperature anomaly according to the chart?,NoCaption
+646,1294,What patterns or trends can be observed in global temperature anomalies from the 1930s to the 1990s?,WithCaption
+647,1294,What general trend can be observed in the surface temperature anomalies from the 1930s to the 1990s?,WithCaption_Category
+648,1294,"To what extent do the hindcast models using anthropogenic-only forcing differ from those using both anthropogenic and natural forcings, particularly in decades like the 1930s and 1940s?",WithCaption_Category_Keywords
+649,1294,Which climate model shows the greatest variation in temperature anomaly predictions across the decades?,NoCaption
+650,1294,"How consistent are the hindcasts from different models with the observed anomalies, especially post-1950?",WithCaption
+651,1294,During which decade do the hindcast models show the largest spread in uncertainty (based on the length of the vertical bars)?,WithCaption_Category
+652,1294,What does the divergence between the persistence model and observed anomalies in the 1990s suggest about the probabilistic reliability of assuming past trends will continue unchanged?,WithCaption_Category_Keywords
+653,1294,"What trend, if any, is observed in the AR4 ensemble predictions over time?",NoCaption
+654,1294,What does the chart suggest about the relative influence of anthropogenic versus natural forcings in simulations?,WithCaption
+655,1294,"How does the performance of persistence-based forecasts compare to both observed and modeled anomalies, particularly in later decades?",WithCaption_Category
+656,1294,"Are there specific decades where the AR4 ensemble mean (thick green line) consistently aligns or significantly diverges with observed temperature anomalies, and what might this imply for model calibration?",WithCaption_Category_Keywords
+657,1294,How consistent are the various model predictions with the observed anomalies in the last two decades?,NoCaption
+658,1294,How do the uncertainty ranges (5 to 95% confidence bounds) vary across the decades and model hindcasts?,WithCaption
+659,1294,"Which hindcast models appear to closely track observed anomalies over multiple decades, and what might this suggest about their reliability?",WithCaption_Category
+660,1294,How do the widths of the confidence bounds associated with each model reflect the degree of uncertainty or probabilistic confidence in temperature anomaly predictions for each decade?,WithCaption_Category_Keywords
+661,1294,Which decade experienced the greatest range (error bars) of predicted temperature anomalies across the models?,NoCaption
+662,1294,In what decades do the hindcast anomalies show the greatest deviation from the observed anomalies?,WithCaption
+663,1294,What does the relatively low anomaly and large uncertainty range in the 1940s suggest about hindcast sensitivity during that period?,WithCaption_Category
+664,1294,"What noticeable patterns or trends in global mean temperature anomalies can be identified from the 1930s through the 1990s according to observed values, and how do these patterns compare with the projections from various hindcast models?",WithCaption_Category_Keywords
+665,1294,How does the persistence model compare to observed anomalies across the different decades?,NoCaption
+666,1294,How does the thick green line representing the AR4 ensemble compare with individual model hindcasts and observed values?,WithCaption
+667,1294,In how many decades does the observed anomaly fall outside the 5–95% confidence interval of at least one hindcast model?,WithCaption_Category
+668,1294,"How well do hindcasts for the 1950s onward match the observed anomalies, and what metrics or visual cues in the chart support the judgment of agreement?",WithCaption_Category_Keywords
+669,1294,Are there any decades where observed anomalies fall outside the predicted ranges of the majority of models?,NoCaption
+670,1294,"What does the ""persistence"" line indicate about predicting future temperature anomalies using data from the previous decade?",WithCaption
+671,1294,How does the forecasted anomaly for 2000–2009 (relative to 1970–1999) made using the CGCM2 model compare with the hindcasts for earlier decades?,WithCaption_Category
+672,1294,"In terms of descriptive statistics, which model or group of models most frequently centers its hindcast anomaly close to the observed anomaly, suggesting a lower average deviation?",WithCaption_Category_Keywords
+673,1294,How frequently do the observed anomalies fall within the error bars of the AR4 ensemble model?,NoCaption
+674,1294,How did the accuracy of temperature hindcasts improve after the 1950s compared to earlier decades?,WithCaption
+675,1294,What does the consistency between observed and hindcast anomalies from the 1950s onward imply about the influence of external forcing in model simulations?,WithCaption_Category
+676,1294,"How sensitive are the hindcast estimates for the 1930s and 1940s to their modeling assumptions, and does the chart display any indication of greater model spread or disagreement during this time?",WithCaption_Category_Keywords
+677,1294,What general pattern can be observed in global temperature anomalies from 1930 to 2000?,NoCaption
+678,1294,What insight does the chart provide about the reliability of hindcasts for the 1930s and 1940s?,WithCaption
+679,1294,Which decades demonstrate the greatest divergence between hindcasts using only anthropogenic forcing versus those incorporating both anthropogenic and natural forcings?,WithCaption_Category
+680,1294,What forecasting inference can be drawn from the CGCM2 simulated projection for 2000–2009 when compared with past hindcast performance and the trend line of observed anomalies?,WithCaption_Category_Keywords
+681,1301,What is the difference between gross CO₂ emissions and net CO₂ emissions for each pathway shown?,NoCaption
+682,1301,What does the difference between the gross CO₂ emissions (red bar) and the net CO₂ emissions (purple bar) indicate in the context of carbon dioxide removal (CDR)?,WithCaption
+683,1301,How does the net CO₂ emission (purple bar) compare across the four pathway archetypes from 2018 to 2100?,WithCaption_Category
+684,1301,"How does the total gross CO₂ emissions (red bar) compare across the four pathway archetypes, and what does this suggest about the relative emission intensities?",WithCaption_Category_Keywords
+685,1301,Which pathway results in the lowest net CO₂ emissions from 2018 to 2100?,NoCaption
+686,1301,How do the contributions of BECCS (grey bar) and AFOLU CDR (green bar) vary across the four 1.5°C-consistent pathway archetypes?,WithCaption
+687,1301,"Which pathway class relies most heavily on Bioenergy with Carbon Capture and Storage (BECCS, grey bar) in achieving its total Carbon Dioxide Removal (CDR)?",WithCaption_Category
+688,1301,What inferences can be made about the role of BECCS and AFOLU CDR (green and grey bars) in reducing net CO₂ emissions across these scenarios?,WithCaption_Category_Keywords
+689,1301,In which pathway is the “BECCS” (Bioenergy with Carbon Capture and Storage) component the largest?,NoCaption
+690,1301,"In which pathway archetype is the total cumulative CO₂ emissions (2018–2100) the highest, and what might this imply about its reliance on CDR?",WithCaption
+691,1301,In which pathway does the cumulative net negative CO₂ emission (difference between orange and purple bars) appear to be the largest?,WithCaption_Category
+692,1301,"To what extent do any of the scenarios produce net negative emissions (black bar below zero line), and how might this impact long-term warming projections?",WithCaption_Category_Keywords
+693,1301,"How does the amount of CO₂ sequestered by AFOLU CDR (Agriculture, Forestry, and Other Land Use Carbon Dioxide Removal) vary across the scenarios?",NoCaption
+694,1301,How does the inclusion of Earth system feedbacks (grey shaded area) affect the estimated remaining carbon budget compared to the range without these feedbacks (blue shaded area)?,WithCaption
+695,1301,How does the maximum (peak) CO₂ emission (orange bar) relate to the gross CO₂ emission (red bar) across the different pathway classes?,WithCaption_Category
+696,1301,How do the net CO₂ emissions (purple bar) in each pathway align with the blue shaded range of the remaining carbon budget for a 66%–50% chance of staying below 1.5°C?,WithCaption_Category_Keywords
+697,1301,"Which pathway achieves net negative CO₂ emissions, and by how much?",NoCaption
+698,1301,"Which pathway results in net negative CO₂ emissions, and how is this represented in the chart?",WithCaption
+699,1301,Which pathway stays entirely within the estimated remaining 1.5°C carbon budget (blue shaded range) even after accounting for additional Earth system feedbacks (grey shaded range)?,WithCaption_Category
+700,1301,"What is the variability in cumulative CO₂ emissions (2018–2100) between scenarios, and how does that variability relate to median warming outcomes, indicating possible uncertainties?",WithCaption_Category_Keywords
+701,1301,How does the total CO₂ produced by the economy (gross emissions) compare among the different pathways?,NoCaption
+702,1301,What relationship can be observed between the maximum (peak) CO₂ emissions (orange bar) and the projected year-2100 warming for each pathway?,WithCaption
+703,1301,"How does the AFOLU CDR (green bar) contribution vary across the pathway archetypes, and what does this suggest about land use strategies?",WithCaption_Category
+704,1301,"In which scenario does the difference between maximum (peak) CO₂ (orange bar) and net CO₂ emissions (purple) appear greatest, and what does this reveal about cumulative efforts in carbon dioxide removal?",WithCaption_Category_Keywords
+705,1301,"What is the peak amount of CO₂ emissions after subtracting CDR for each pathway, and how does it relate to the temperature peak reported?",NoCaption
+706,1301,How do the cumulative net CO₂ emissions (purple bar) compare to the estimated remaining carbon budget (blue shaded area) for each pathway?,WithCaption
+707,1301,What proportion of the gross CO₂ emissions are not emitted due to fossil CCS in each scenario (as indicated by the hatched segments)?,WithCaption_Category
+708,1301,How does the inclusion of additional Earth system feedbacks (grey shaded area) shift the interpretation of pathway feasibility compared to the base carbon budget (blue shaded area)?,WithCaption_Category_Keywords
+709,1301,How many pathways stay within the remaining 1.5°C carbon budget when accounting for feedbacks?,NoCaption
+710,1301,"Which pathway shows the lowest reliance on gross CO₂ emissions, and what implications might this have for climate mitigation strategies?",WithCaption
+711,1301,"Based on the visual difference between gross and net CO₂ emissions, which pathway achieves the highest overall carbon dioxide removal?",WithCaption_Category
+712,1301,"What patterns emerge regarding the relative contributions of BECCS versus AFOLU CDR among scenarios, and how might this influence sustainability and land use policy considerations?",WithCaption_Category_Keywords
+713,1301,Which pathway relies most heavily on fossil carbon capture and storage (Fossil CCS) to reduce emissions?,NoCaption
+714,1301,Why is the difference between gross and net CO₂ emissions important when evaluating 1.5°C-consistent pathways?,WithCaption
+715,1301,How do the cumulative CO₂ emissions across pathways compare to the remaining carbon budget range for a one-in-two to two-in-three chance of limiting warming to 1.5°C?,WithCaption_Category
+716,1301,"Which pathway(s) fall entirely within the remaining carbon budget range (either blue or grey areas), and what can be observed about the balance between emissions and removals in those cases?",WithCaption_Category_Keywords
+717,1301,How do the median and peak warming estimates correspond to different CO₂ emission scenarios?,NoCaption
+718,1301,What can be inferred about the role of CDR in achieving climate targets from the composition and height of the bars across the different pathways?,WithCaption
+719,1301,Which pathway class results in the lowest total amount of CO₂ produced by the economy (total height of the black plus red segments)?,WithCaption_Category
+720,1301,"Given the distribution of gross, net, and peak CO₂ emissions, how might scenario LED indicate a more aggressive approach to emissions reduction or CDR implementation compared with others?",WithCaption_Category_Keywords
+721,1453,How does the cumulative system cost vary with increasing cumulative CO₂ emissions for each emissions scenario?,NoCaption
+722,1453,How do cumulative emissions correlate with cumulative system costs across different CO₂ stabilization levels?,WithCaption
+723,1453,How does system cost correlate with cumulative CO₂ emissions across different stabilization scenarios (450 to 750 ppm) within each technology pathway?,WithCaption_Category
+724,1453,"How does the cumulative system cost vary with different CO₂ stabilization levels (450, 550, 650, 750 ppm) across the outlined scenarios, and what patterns can be observed?",WithCaption_Category_Keywords
+725,1453,Which emissions scenario results in the highest cumulative system cost at 450 ppmv CO₂ stabilization?,NoCaption
+726,1453,"Which scenario among A1G, A1B, A1C, and A1T shows the lowest cumulative emissions and system costs?",WithCaption
+727,1453,Which technology pathway shows the greatest cost savings under a 450 ppm stabilization scenario compared to its alternative baseline?,WithCaption_Category
+728,1453,What does the chart suggest about the trade-off between cumulative emissions and system costs under the no-climate policy baselines compared to the stabilization scenarios?,WithCaption_Category_Keywords
+729,1453,Which stabilization level shows the smallest variation in system cost across all scenarios?,NoCaption
+730,1453,What is the range of cumulative system costs and emissions observed across all scenarios presented?,WithCaption
+731,1453,"Based on the visual trends, how do stabilization scenarios shift systems costs relative to baseline scenarios for A1B, A1G, A1C, and A1T?",WithCaption_Category
+732,1453,"Can we infer a correlation between lower CO₂ stabilization targets and increased system costs, and how consistent is this trend across different scenario families?",WithCaption_Category_Keywords
+733,1453,"How do the baseline trajectories (A1G, A1B, A1C, A1T) differ in terms of their cumulative CO₂ emissions and associated system costs?",NoCaption
+734,1453,"How do the CO₂ stabilization targets (450, 550, 650, 750 ppm) affect the system cost compared to their respective baseline scenarios?",WithCaption
+735,1453,What is the approximate range of cumulative emissions (in GtCO₂) associated with achieving a 450 ppm stabilization across all technology pathways?,WithCaption_Category
+736,1453,"Given the total cumulative GDP of around $30,000 trillion, what proportion of GDP do the system costs represent at each stabilization level, and how might this inform relative performance evaluation?",WithCaption_Category_Keywords
+737,1453,"Which scenario consistently results in the lowest cumulative system cost, and at what ppmv stabilization levels is this observed?",NoCaption
+738,1453,"Which stabilization level (among 450, 550, 650, and 750 ppm) appears to cause the greatest increase in system cost relative to the baseline?",WithCaption
+739,1453,"How does the relative increase in system costs from 450 ppm to 750 ppm compare within a single technology group (e.g., A1G or A1C)?",WithCaption_Category
+740,1453,"What level of uncertainty or variability might exist in these cost and emission estimates over such a long time frame (1990–2100), considering the probabilistic nature of long-term projections?",WithCaption_Category_Keywords
+741,1453,"How do the stabilization targets (450, 550, 650, 750 ppmv) cluster in terms of cost and emissions across the various scenarios?",NoCaption
+742,1453,"Which technology assumption group (A1G, A1B, A1C, or A1T) demonstrates the most cost-effective reduction in emissions?",WithCaption
+743,1453,Which technology pathway achieves both the lowest system cost and cumulative emissions under a 450 ppm stabilization scenario?,WithCaption_Category
+744,1453,"How do the baseline scenarios (such as A1G, A1B, A1C) compare in terms of emissions and cost efficiency, and what assumptions could explain these differences?",WithCaption_Category_Keywords
+745,1453,What is the approximate increase in cumulative system cost when going from a 750 ppmv to a 450 ppmv stabilization level within the A1G scenario?,NoCaption
+746,1453,How does the A1T scenario compare to other technology assumption scenarios in terms of emissions and costs under stabilization targets?,WithCaption
+747,1453,What patterns can be observed in the emissions-to-cost tradeoffs across the four technology pathways when moving from no-policy baselines to stricter stabilization targets?,WithCaption_Category
+748,1453,To what extent do changes in technology assumptions influence the shift in both system costs and emissions between the baselines and stabilization paths?,WithCaption_Category_Keywords
+749,1453,"Which scenario reaches the highest cumulative CO₂ emissions, and how does its cost compare with other scenarios at the same stabilization level?",NoCaption
+750,1453,Are there any scenarios in which lower emissions are achieved without significant increases in system cost compared to the baseline?,WithCaption
+751,1453,"What is the estimated fraction of cumulative system costs (1990–2100) relative to total cumulative GDP (approximately 30,000 trillion USD) under the most expensive stabilization pathway?",WithCaption_Category
+752,1453,"How might the observed trend that more stringent stabilization targets (e.g., 450 ppm) lead to lower emissions but higher costs inform future forecasting and policy decision-making frameworks?",WithCaption_Category_Keywords
+753,1453,How do the trends for scenario A1T differ from the other scenarios in terms of cost-emissions relationships?,NoCaption
+754,1453,How do the trajectories of system costs vary with decreasing CO₂ stabilization targets (from 750 ppm to 450 ppm)?,WithCaption
+755,1453,"Given the visual slope of stabilization trajectories for each technology pathway, which one shows the steepest cost increase for tighter CO₂ targets?",WithCaption_Category
+756,1453,"What visual elements in the chart (e.g., color-coding, markers) effectively distinguish between baselines and stabilization scenarios, and how do they support data interpretation actions?",WithCaption_Category_Keywords
+757,1453,"Are there any scenarios where higher cumulative emissions are associated with lower system costs, and what might that indicate visually?",NoCaption
+758,1453,"What does the comparison between the cumulative system costs and cumulative GDP (30,000 trillion US$) suggest about the economic impact of climate stabilization efforts?",WithCaption
+759,1453,"From a forecasting perspective, how do the different technology baselines affect future cost-efficiency potential in meeting climate stabilization goals?",WithCaption_Category
+760,1453,What does the relatively tight clustering of system costs across some ppm levels suggest about the sensitivity of total system cost to small changes in emission targets?,WithCaption_Category_Keywords
+761,1697,How do volcanic forcing events correlate with temperature anomalies in the NH (Northern Hemisphere) over the last millennium?,NoCaption
+762,1697,"How did volcanic forcing vary over the last 1.1 thousand years, and what periods show the most significant negative radiative forcing?",WithCaption
+763,1697,How do patterns of volcanic forcing (panel a) correlate with dips in NH temperature anomalies (panel d) over the last 1.1 kyr?,WithCaption_Category
+764,1697,"How does the variability in volcanic forcing (panel a) relate to major dips in Northern Hemisphere (NH) temperature anomalies depicted in panel (d), and can this suggest a probabilistic link between volcanic activity and cooling periods?",WithCaption_Category_Keywords
+765,1697,What trends can be observed in solar irradiance forcing between the years 1000 and 2000?,NoCaption
+766,1697,"What trends can be observed in solar irradiance forcing over time, and how do the Bard08-WLS and Bard25 reconstructions compare?",WithCaption
+767,1697,What is the relative contribution of solar irradiance forcing (panel b) compared to volcanic and other forcings (panels a and c) in terms of magnitude and duration throughout the time series?,WithCaption_Category
+768,1697,"In terms of relative performance metrics, how does the contribution of “all other forcings” (panel c) after 1800 compare in magnitude to the earlier part of the millennium, and how might this explain the sharp temperature increases seen in panel (d)?",WithCaption_Category_Keywords
+769,1697,"When did ""All other forcings"" begin to significantly increase, and how does this relate to temperature changes?",NoCaption
+770,1697,"How does the increase in ""all other forcings"" (including greenhouse gases and aerosols) after 1900 compare to earlier periods?",WithCaption
+771,1697,"During which periods does the overlap of reconstructed temperatures (grey shading in panel d) reach the highest levels of agreement, and what might this indicate about the confidence in historical climate reconstructions?",WithCaption_Category
+772,1697,"What observable patterns emerge when comparing the solar irradiance forcing (panel b) with fluctuations in reconstructed NH temperatures (panel d), particularly during the 1600–1800 period?",WithCaption_Category_Keywords
+773,1697,Which model or set of conditions in panel (d) shows the highest temperature anomaly after 1900?,NoCaption
+774,1697,In what ways do the simulated Northern Hemisphere (NH) temperature responses differ between the various climate models under natural and anthropogenic forcings?,WithCaption
+775,1697,"How do the temperature simulations under all forcings diverge from those using only natural forcings after 1900, and what does this suggest about the impact of anthropogenic influences?",WithCaption_Category
+776,1697,"Considering the descriptive statistics of the shaded grey area in panel (d), which represents the overlap of reconstructed temperatures, what can be inferred about the confidence or uncertainty in historical temperature estimates across different centuries?",WithCaption_Category_Keywords
+777,1697,"What is the relationship between periods of high volcanic forcing (e.g., large negative spikes) and drops in NH temperature?",NoCaption
+778,1697,"How closely do the simulated NH temperature anomalies align with the range of reconstructed temperature anomalies, especially during major peaks and troughs?",WithCaption
+779,1697,"What trends are observable in ""all other forcings"" (panel c) beginning around 1800, and how do these trends coincide with changes in simulated NH temperature anomalies?",WithCaption_Category
+780,1697,"How does the smoothed nature of the time series in all panels, accomplished through a Gaussian-weighted filter, affect the interpretation of short-term fluctuations versus long-term trends, particularly in forecasting and inference methods?",WithCaption_Category_Keywords
+781,1697,How do the natural-only forcing models compare with the models that included anthropogenic forcings in reproducing the 20th-century temperature rise?,NoCaption
+782,1697,What relationship can be observed between sharp volcanic forcing events and corresponding NH temperature anomalies?,WithCaption
+783,1697,"Based on the smoothed anomalies, which of the three forcing types shows the most consistent long-term trend, and how might this relate to overall climate patterns?",WithCaption_Category
+784,1697,"What trend differences are visible in panel (d) between scenarios that include all forcings versus only natural ones, and how might this inform interpretations of anthropogenic influence?",WithCaption_Category_Keywords
+785,1697,"At what periods is the overlap of reconstructed temperatures the highest, and what might that imply about the certainty of temperature reconstructions?",NoCaption
+786,1697,"During which centuries do the reconstructions show the lowest agreement among temperature anomalies, as indicated by lighter shading?",WithCaption
+787,1697,"What inference can be drawn from the temperature response (panel d) during periods of intense volcanic forcing, such as around 1250 or 1815?",WithCaption_Category
+788,1697,To what extent does the wide spread of model simulations and reconstructions in panel (d) during the Medieval Warm Period (~1000–1300) and the Little Ice Age (~1400–1800) suggest uncertainty in historical climate reconstructions and underlying forcings?,WithCaption_Category_Keywords
+789,1697,Which period (century) shows the greatest temperature variability according to the chart?,NoCaption
+790,1697,What is the significance of smoothing with a Gaussian-weighted filter in interpreting the temperature and forcing data over time?,WithCaption
+791,1697,"Which climate model scenarios (e.g., Climber2 vs. Climber3x) show the greatest deviation from the mean reconstructed temperature, and during what periods is this divergence most pronounced?",WithCaption_Category
+792,1697,"How does the change in radiative forcing in all three panels (a–c) around the year 1900 correlate with the observed steep upward temperature anomaly in panel (d), and what might this indicate about the sensitivity of climate to modern forcings?",WithCaption_Category_Keywords
+793,1697,How does the temperature anomaly change before and after the onset of industrialization (around 1850)?,NoCaption
+794,1697,How do the temperature anomalies under only natural forcings compare with those under all forcings after the year 1900?,WithCaption
+795,1697,"How do the simulated temperature anomalies compare in periods with minimal radiative forcing variation, such as between 1000–1100 or 1500–1600?",WithCaption_Category
+796,1697,"Given the overlapping temperature reconstructions and multiple scenario lines, how does the visualization method (e.g., shading to depict overlap) help articulate the degree of consensus or variability in historical temperature estimates?",WithCaption_Category_Keywords
+797,1697,"Among the different combinations of models and forcings, which show the closest alignment with the reconstructed temperature data?",NoCaption
+798,1697,What might explain the rapid temperature increase observed toward the end of the timeline in the context of the radiative forcing components shown?,WithCaption
+799,1697,What probabilistic insights can be drawn from the overlap shading in panel d regarding the uncertainty of reconstructed historical temperature records?,WithCaption_Category
+800,1697,How might extending the records with the mean of adjacent values to enable end-point smoothing introduce assumptions that affect confidence levels in interpreting the most recent (near-2000) and earliest (pre-1100) temperature and forcing data?,WithCaption_Category_Keywords

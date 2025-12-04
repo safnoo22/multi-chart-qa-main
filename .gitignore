@@ -1,0 +1,19 @@
+# Ignore everything by default
+*
+
+# Allow gitignore itself
+!.gitignore
+!README.md
+!Readme.txt
+
+# Allow the folders you want to track
+!01 Python-Server/
+!02 ReactApp/
+
+# Inside these folders, allow all files recursively
+!01 Python-Server/**
+!02 ReactApp/**
+
+# STILL ignore large or generated folders inside them:
+01 Python-Server/__pycache__/
+02 ReactApp/node_modules/

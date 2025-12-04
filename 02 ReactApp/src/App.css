@@ -1,0 +1,43 @@
+.App{
+  display: flex;
+  flex-direction: column;
+}
+
+.row1 {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap; /* Prevent wrapping */
+  gap: 20px; /* Add spacing between children */
+  margin-top: 10px;
+}
+.chartdisplay-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: no-wrap; 
+  overflow-x: auto; /* Enable horizontal scrolling */
+  gap: 100px; /* Add spacing between children */
+}
+.row2 {
+  display: flex;
+  flex-direction: row;
+  align-items: center; /* Center align the content */
+  margin-top: 30px;
+  margin-left: 20px; /* Add left margin for spacing */
+}
+.row3 {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Align the content to the left */
+}
+.row3_items {
+  display: flex;
+  flex-direction: row;
+  gap: 20px; /* Add spacing between items */
+}
+.item2{
+  width: 600px;
+  display: flex;
+  align-items: center; /* Center align the content vertically */
+  justify-content: center; /* Center align the content horizontally */
+}
